@@ -4,7 +4,7 @@ services:
     build: ./infra/kerberos
     container_name: enade-kerberos
     environment:
-      KRB5_KDC_MASTER_PASSWORD: ${KRB5_KDC_MASTER_PASSWORD:?Defina KRB5_KDC_MASTER_PASSWORD no .env}
+      KRB5_KDC_MASTER_PASSWORD: "${KRB5_KDC_MASTER_PASSWORD:?Defina_KRB5_KDC_MASTER_PASSWORD_em_.env}"
     volumes:
       - kerberos_db:/var/lib/krb5kdc
       - kerberos_keytabs:/keytabs
@@ -88,11 +88,11 @@ services:
   redis:
     image: redis:7-alpine
     environment:
-      REDIS_PASSWORD: ${REDIS_PASSWORD:?Defina REDIS_PASSWORD no .env}
-    command: ["sh", "-c", 'exec redis-server --appendonly yes --requirepass "$$REDIS_PASSWORD"']
+      REDIS_PASSWORD: "${REDIS_PASSWORD:?Defina_REDIS_PASSWORD_em_.env}"
+    command: ["sh", "-c", "exec redis-server --appendonly yes --requirepass \"$REDIS_PASSWORD\""]
     volumes: ["redis_data:/data"]
     healthcheck:
-      test: ["CMD-SHELL", 'redis-cli -a "$$REDIS_PASSWORD" ping | grep -q PONG']
+      test: ["CMD-SHELL", "REDISCLI_AUTH=$REDIS_PASSWORD redis-cli ping | grep -q PONG"]
       interval: 5s
       timeout: 3s
       retries: 15
@@ -102,7 +102,7 @@ services:
     environment:
       LDAP_ORGANISATION: ENADE
       LDAP_DOMAIN: example.org
-      LDAP_ADMIN_PASSWORD: ${LDAP_PASSWORD:-admin_dev_password_change_me}
+      LDAP_ADMIN_PASSWORD: "${LDAP_PASSWORD:?Defina_LDAP_PASSWORD_em_.env}"
       LDAP_TLS: "false"
     ports: ["389:389"]
     volumes:
@@ -121,7 +121,7 @@ services:
       KRB5CCNAME: FILE:/tmp/krb5cc_api
       ELASTIC_URL: https://elasticsearch:9200
       ELASTIC_CA_CERTS: /etc/elasticsearch/certs/ca.crt
-      REDIS_URL: redis://default:${REDIS_PASSWORD}@redis:6379/0
+      REDIS_URL: "${REDIS_URL:?Defina_REDIS_URL_em_.env}"
     ports: ["8000:8000"]
     volumes:
       - .:/app
@@ -147,7 +147,7 @@ services:
       KRB5CCNAME: FILE:/tmp/krb5cc_worker
       ELASTIC_URL: https://elasticsearch:9200
       ELASTIC_CA_CERTS: /etc/elasticsearch/certs/ca.crt
-      REDIS_URL: redis://default:${REDIS_PASSWORD}@redis:6379/0
+      REDIS_URL: "${REDIS_URL:?Defina_REDIS_URL_em_.env}"
     volumes:
       - .:/app
       - ./data:/app/data
