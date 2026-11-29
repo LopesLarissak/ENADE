@@ -68,6 +68,28 @@ jobs:
           done
           echo "API não ficou saudável dentro do prazo." >&2
           exit 1
+      - name: Diagnosticar falha do Compose sem expor segredos
+        if: failure()
+        run: |
+          docker compose ps -a
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+
+          sensitive = {"API_SECRET", "REDIS_PASSWORD", "LDAP_PASSWORD", "KRB5_KDC_MASTER_PASSWORD", "REDIS_URL"}
+          values = []
+          for line in Path(".env").read_text().splitlines():
+              key, sep, value = line.partition("=")
+              if sep and key in sensitive and value:
+                  values.append(value)
+          result = subprocess.run(["docker", "compose", "logs", "--no-color", "--tail=120", "openldap"], capture_output=True, text=True, check=False)
+          output = result.stdout + "\n" + result.stderr
+          for value in sorted(values, key=len, reverse=True):
+              output = output.replace(value, "[REDACTED]")
+          output = re.sub(r"(?i)((?:\w*password|\w*secret|\w*token)\s*[:=]\s*)\S+", r"\1[REDACTED]", output)
+          print(output[-12000:])
+          PY
       - name: Encerrar serviços e remover volumes temporários
         if: always()
         run: docker compose down -v --remove-orphans
