@@ -10,15 +10,18 @@ jobs:
   git-security:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: Verificar arquivos locais e modelo de ambiente
         run: bash scripts/verify_git_security.sh
       - name: Procurar segredos no histórico Git
-        uses: gitleaks/gitleaks-action@v2
+        uses: gitleaks/gitleaks-action@v3
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_COMMENTS: "false"
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: "false"
+          GITLEAKS_ENABLE_SUMMARY: "false"
   clean-compose:
     runs-on: ubuntu-24.04
     timeout-minutes: 40
