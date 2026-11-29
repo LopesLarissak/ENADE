@@ -1,0 +1,2190 @@
+1 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 2 | questão 1
+tEXtO i
+ Em época de censura, a própria existência da arte passa a ser questi onada. Surgem debates em jornais,
+na rua, em casa, para discuti r sua relevância. Não podemos deixar de nos perguntar como chegamos a
+essa estranha situação em que precisamos justi fi car a própria existência da arte. Ela pode ser julgada
+apressadamente como boa ou ruim, mas nem por isso deixa de ser arte.
+ O cineasta franco-suíço Jean-Luc Godard aponta para o fato de que “a cultura é a regra; a arte é a exceção”.
+A arte é, dentro da cultura, o que tensiona a própria cultura para assim levá-la para outros lugares.
+Enquanto a cultura regula, a arte destoa e movimenta. A arte questi ona, incomoda e transforma. Arte e
+cultura se contradizem, mas andam de mãos dadas.
+ Os psicanalistas Suely Rolnik e Félix Guatt ari consideram que o conceito de cultura é profundamente
+reacionário. É uma maneira de separar ati vidades semióti cas em esferas, às quais os homens são
+remeti dos. Tais ati vidades, assim isoladas, são padronizadas para o modo de semioti zação dominante.
+A arte, por sua vez, existe plenamente quando junta o que é separado, questi ona o que é geralmente
+aceito, grita onde há silêncio, desorganizando e reorganizando a cultura. Quando se discutem os limites
+da arte, são, na verdade, os limites da nossa tolerância que estão sendo debati dos.
+ SEROUSSI, B. O que faz a arte?  In : OLIVIERE, C.; NATALE, E. (org.).  direito, arte e liberdade .
+São Paulo: Edições Sesc SP, 2018. p. 26-42 (adaptado).
+ tEXtO ii
+ Capítulo i
+Dos Direitos e Deveres Individuais e Coleti vos
+ Art. 5º Todos são iguais perante a lei, sem disti nção de qualquer natureza, garanti ndo-se aos brasileiros e
+aos estrangeiros residentes no País a inviolabilidade do direito à vida, à liberdade, à igualdade, à segurança
+e à propriedade, nos termos seguintes:
+ [...]
+ IX - é livre a expressão da ati vidade intelectual, artí sti ca, cientí fi ca e de comunicação, independentemente
+de censura ou licença.
+ BRASIL. Consti tuição Federal do Brasil. Disponível em: htt ps://www.senado.leg.br/ati vidade/const/con1988/con1988_15.12.2016/art_5_.asp.
+Acesso em: 2 maio 2020.
+ Considerando as informações e os argumentos presentes nos textos I e II, discorra a respeito da relação
+entre arte, cultura e censura, à luz da ideia de liberdade artí sti ca garanti da pela Consti tuição Federal
+de 1988. Apresente, em seu texto, duas ações educati vas que podem contribuir para minimizar essas
+tensões e garanti r a liberdade artí sti ca prevista pela lei. (valor: 10,0 pontos)
+*R0220212*
+3
+CIÊNCIA DA COMPUTAÇÃO
+RaSCuNHO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+Área livre
+*R0220213*
+4
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+2 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 5 | questão 1
+A chance de uma criança de baixa renda ter um futuro melhor que a realidade em que nasceu está,
+em maior ou menor grau, relacionada à escolaridade e ao nível de renda de seus pais. Nos países ricos,
+o "elevador social" anda mais rápido. Nos emergentes, mais devagar. No Brasil, ainda mais lentamente.
+O país ocupa a segunda pior posição em um estudo sobre mobilidade social feito pela Organização
+para a Cooperação e Desenvolvimento Econômico (OCDE), em 2018, com dados de 30 países. Segundo
+os resultados, seriam necessárias nove gerações para que os descendentes de um brasileiro entre os
+10% mais pobres ati ngissem o nível médio de rendimento do país. A esti mati va é a mesma para a
+África do Sul e só perde para a Colômbia, onde o período de ascensão levaria 11 gerações. Mais de
+1/3 daqueles que nascem entre os 20% mais pobres no Brasil permanece na base da pirâmide, enquanto
+apenas 7% consegue chegar aos 20% mais ricos. Filhos de pais na base da pirâmide têm difi culdade
+de acesso à saúde e maior probabilidade de frequentar uma escola com ensino de baixa qualidade.
+A educação precária, em geral, limita as opções para esses jovens no mercado de trabalho.
+Sobram-lhes empregos de baixa remuneração, em que a possibilidade de crescimento salarial para
+quem tem pouca qualifi cação é pequena – e a chance de perpetuação do ciclo de pobreza, grande.
+ LEMOS, V. Brasil é o segundo pior em mobilidade social em  ranking de 30 países. BBC News Brasil, 15 jun. 2018 (adaptado).
+ A parti r das informações apresentadas, é correto afi rmar que
+A  o fator ambiental e o fator demográfi co afetam a mobilidade social observada, sendo ela menor nos
+países que apresentam as maiores taxas de natalidade.
+B  a baixa organização social dos economicamente menos favorecidos determina a baixa mobilidade
+social da base para o topo da pirâmide.
+C  a mobilidade social é caracterizada por um fator ancestral que se revela ao longo das gerações, sendo
+um limitador da efi cácia de políti cas públicas de redução das desigualdades sociais.
+D  a análise de mobilidade social permite a observação de um ciclo vicioso, que se caracteriza por uma
+subida nas camadas sociais seguida de uma queda, repeti ndo-se esse ciclo de modo sucessivo.
+E  a ascensão social depende de fatores viabilizadores que estão fora do alcance das camadas pobres,
+o que ocasiona conﬂ itos sociais em busca do acesso a tais fatores.
+Área livre
+*R0220215*
+6
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+3 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 9 | questão 4
+Além do contexto econômico, o avanço da tecnologia também é um dos responsáveis pelo aumento dos
+trabalhadores informais. E a tendência de contratação de  freelancers por meio de plataformas digitais,
+como aplicati vos de  delivery e de mobilidade urbana, ganhou até um nome:  Gig Economy , ou economia
+dos bicos. Para os gigantes de tecnologia detentores desses aplicati vos, os motoristas são trabalhadores
+autônomos, que não possuem vínculo empregatí cio. Além de não estarem sujeitos a nenhuma
+regulamentação e proteção legal, os profi ssionais que desenvolvem esse ti po de trabalho deixam de
+contribuir para a Previdência Social e de possuir benefí cios como Fundo de Garanti a por Tempo de
+Serviço (FGTS), férias e décimo terceiro salário. Não obstante, ainda arcam com todo o custo da ati vidade
+que exercem. Em uma reportagem que ouviu alguns desses trabalhadores, motoristas afi rmaram sofrer
+com problemas de coluna e com o estresse no trânsito, além das longas jornadas de trabalho. Por esses
+moti vos, a  Gig Economy está no centro de uma discussão mundial acerca da responsabilidade dessas
+companhias milionárias sobre as condições de trabalho da mão de obra que contratam. No meio do limbo
+jurídico, quem sofre são os trabalhadores dessas plataformas, que fi cam duplamente desprotegidos ―
+pelas empresas e pelo Estado.
+ Disponível em: htt ps://exame.abril.com.br/carreira/quais-sao-as-consequencia-do-trabalho-informal-no-pais/.
+Acesso em: 18 abr. 2020 (adaptado).
+ A parti r das informações apresentadas, avalie as asserções a seguir e a relação proposta entre elas.
+I.  Trabalhadores autônomos informais que atuam em plataformas digitais sem qualquer vínculo
+empregatí cio, desprotegidos de regulamentação ou lei trabalhista, compõem a  Gig Economy .
+ pORQuE
+II.  Os trabalhadores, na  Gig Economy , arcam com todos os custos necessários para desempenhar
+o seu trabalho, ganham por produção e enfrentam longas jornadas diárias, o que os deixa mais
+desgastados e com problemas de saúde.
+ A respeito dessas asserções, assinale a opção correta.
+A  As asserções I e II são proposições verdadeiras, e a II é uma justi fi cati va correta da I.
+B  As asserções I e II são proposições verdadeiras, mas a II não é uma justi fi cati va correta da I.
+C  A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+D  A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
+E  As asserções I e II são proposições falsas.
+Área livre
+*R0220219*
+10
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+4 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 11 | questão 6
+A pandemia ocasionada pelo novo Coronavírus gerou impactos negati vos na economia e nos negócios,
+intensifi cando problemas sociais no mundo todo. Nos Estados Unidos, um estudo realizado com a
+parceria de duas importantes universidades verifi cou que a expectati va de vida dos norte-americanos
+caiu 1,1 ano em 2020. A nova expectati va é de 77,4 anos. De acordo com o estudo, esta foi a maior queda
+anual da expectati va de vida já registrada nos últi mos 40 anos.  O declínio é ainda maior se considerada a
+expectati va de vida para negros que moram no país, cuja queda foi de 2,1 anos. Para a população lati na,
+essa queda foi de 3 anos. O declínio na expectati va de vida dos lati nos é signifi cati vo, uma vez que eles
+apresentam menor incidência de condições crônicas que são fatores de risco para a Covid-19 em relação
+às populações de brancos e negros.
+ LOUREIRO, R. Covid-19 reduz gravemente expectativa de vida de negros e latinos nos EUA. Revista Exame, 2021 (adaptado).
+Considerando as informações apresentadas no texto, avalie as asserções a seguir e a relação proposta
+entre elas.
+I.  O efeito desproporcional da pandemia da Covid-19 na expectati va de vida da população negra e
+lati no-americana estabelece relação com sua situação de vulnerabilidade social.
+ pORQuE
+II.  Uma hipótese que pode ser levantada quanto à diminuição da expectati va de vida de negros e
+lati no-americanos está relacionada às suas precárias condições de trabalho, levando-os a maior
+possibilidade de exposição ao contágio pelo novo Coronavírus.
+ A respeito dessas asserções, assinale a opção correta.
+A  As asserções I e II são proposições verdadeiras, e a II é uma justi fi cati va correta da I.
+B  As asserções I e II são proposições verdadeiras, mas a II não é uma justi fi cati va correta da I.
+C  A asserção I é uma proposição verdadeira, e a II é uma proposição falsa.
+D  A asserção I é uma proposição falsa, e a II é uma proposição verdadeira.
+E  As asserções I e II são proposições falsas.
+*R02202111*
+12
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+5 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 14 | questão 3
+Um corpo de conhecimento representado na lógica proposicional utiliza os conectivos lógicos de
+implicação ( ® ) que representa o condicional, conjunção ( Ù ) que representa o operador lógico AND,
+a disjunção ( Ú ) que representa o operador lógico OR e a negação ( Ø ) que representa o operador
+lógico NOT. Seja P o seguinte conjunto de fórmulas da lógica proposicional:
+1.a ® Ø b
+2.b Ù a
+3.Ø b Ú b
+seja Q o seguinte conjunto de fórmulas da lógica proposicional:
+4.a Ú b
+5.b ® a
+e seja R a fórmula
+6.Ø b ® a
+Veja a tabela-verdade para estas fórmulas.
+1
+2
+3
+4
+5
+6
+a
+b
+a ® Ø b
+b Ù a
+Ø b Ú b
+a Ú b
+b ® a
+Ø b ® a
+F
+F
+V
+F
+V
+F
+V
+F
+F
+V
+V
+F
+V
+V
+F
+V
+V
+F
+V
+F
+V
+V
+V
+V
+V
+V
+F
+V
+V
+V
+V
+V
+Sabe-se que cada linha da tabela-verdade corresponde a uma atribuição de valores-verdade para os
+símbolos proposicionais (a e b) e cada coluna corresponde à avaliação da fórmula para esta atribuição.
+Algumas definições:
+(i) Uma fórmula é uma tautologia se e somente se, para toda atribuição de valores-verdade, sua avaliação
+é verdadeira.
+(ii) Uma atribuição de valores-verdade satisfaz a um conjunto de fórmulas se e somente se, para toda
+fórmula no conjunto, a avaliação é verdadeira.
+(iii) Um conjunto de fórmulas é satisfazível se e somente se existe uma atribuição de valores-verdade que
+satisfaz o conjunto. Em caso contrário, ele é insatisfazível.
+(iv) Uma fórmula é uma consequência lógica de um conjunto de fórmulas se e somente se, para toda
+atribuição de valores-verdade, se a atribuição satisfaz o conjunto então satisfaz a fórmula.
+COMPONENTE ESPECÍFICO
+*R02202114*
+15
+CIÊNCIA DA COMPUTAÇÃO
+Com base nas informações apresentadas, responda os itens a seguir.
+a)	 Há alguma tautologia nas fórmulas 1 a 6? Justifique sua resposta. (valor: 2,5 pontos)
+b)	 Há algum conjunto (P ou Q) satisfazível? Justifique sua resposta. (valor: 2,5 pontos)
+c)	 Há algum conjunto (P ou Q) insatisfazível? Justifique sua resposta. (valor: 2,5 pontos)
+d)	  A fórmula 6 é consequência lógica de Q? Justifique sua resposta. (valor: 2,5 pontos)
+RASCUNHO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+Área livre
+*R02202115*
+16
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+6 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 17 | questão 5
+Um heap binário é um arranjo que pode ser
+visualizado como uma árvore binária, sendo que
+cada nó da árvore corresponde a um elemento
+do arranjo, como pode ser observado na figura
+a seguir.
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+12 10 11 8
+9
+1
+4
+5
+7
+2
+12
+10
+11
+8
+9
+1
+4
+5
+7
+2
+Percebe-se que existem dois tipos de heaps:
+heaps máximo e heaps mínimo. O heap máximo
+é uma estrutura de dados que possibilita a
+consulta ou extração de forma eficiente do maior
+elemento de uma coleção. A propriedade de heap
+máximo especifica que um nó filho (no código
+calculado pelas funções left e right) tem sempre
+armazenado um valor menor ou igual ao seu pai.
+CORMEN, T. H.; LEISERSON, C. E.; RIVEST, R. L.; STEIN, C.
+Introduction to Algorithms. 3. ed. MIT Press and McGraw-Hill.
+p. 131-161, 2009 (adaptado).
+Considerando a implementação a seguir, o
+heapify é uma função auxiliar para reorganizar
+o arranjo (garantindo a propriedade de heap
+máximo em uma determinada posição do arranjo)
+e buildHeap é uma função que usa heapify
+para reorganizar todas as posições do arranjo
+(garantindo a propriedade de heap máximo para
+todos os elementos).
+int left(int i) { return (2 * i + 1); }
+int right(int i) { return (2 * i + 2); }
+/* a - arranjo, n - número de elementos,
+i - posição do elemento que deve ser
+colocado em propriedade de heap */
+void heapify (int *a, int n, int i)
+{
+   int e, d, max, aux;
+
+   e = left(i);
+   d = right(i);
+   if (e < n && a[e] > a[i])
+      max = e;
+   else
+      max = i;
+   if (d < n && a[d] > a[max])
+      max = d;
+   if (max != i)
+   {
+      aux = a[i];
+      a[i] = a[max];
+      a[max] = aux;
+      heapify(a, n, max);
+   }
+}
+/a - arranjo, n - número de elementos */
+void buildHeap(int *a, int n)
+{
+   int i;
+   for (i = (n-1)/2; i >= 0; i--)
+      heapify(a, n, i);
+}
+*R02202117*
+18
+CIÊNCIA DA COMPUTAÇÃO
+De acordo com as informações apresentadas, faça o que se pede nos itens a seguir.
+a)	 Como ficará o arranjo int a[ ] = {2, 5, 8 ,13, 21, 1, 3, 34} após a execução da
+função buildHeap(a, 8). (valor: 5,0 pontos)
+b)	 Apresente a complexidade de tempo no pior caso para a função heapify, use a notação O ou Q.
+(valor: 5,0 pontos)
+RASCUNHO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+Área livre
+*R02202118*
+19
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+7 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 20 | questão 11
+Uma equipe de cientistas da computação de uma determinada empresa de animação foi designada
+para desenvolver um sistema capaz de varrer a web no intuito de detectar sites que possam estar
+usando imagens de seus personagens de animação sem o devido consentimento. Portanto, o sistema
+deverá receber imagens como entrada, classificá-las entre imagens da empresa e imagens não
+produzidas pela empresa.
+A figura abaixo esboça uma arquitetura de rede neural profunda e o processo de treinamento que os
+cientistas pretendem usar.
+CHOLLET, F. Deep Learning with Python. New York: Manning Publications, 2017 (adaptado).
+Após uma tentativa, notaram-se duas dificuldades: 1) o tempo de treinamento da rede estava muito
+longo e 2) a acurácia da rede treinada não estava no patamar aceito pela empresa.
+Diante deste contexto, avalie as afirmações a seguir.
+I.	 Aumentar o número de camadas é uma alternativa que pode levar a uma melhora na acurácia,
+além de diminuir o tempo de treinamento da rede.
+II.	 Fazer uso de redes convolucionais é uma alternativa que pode levar a uma melhora na acurácia,
+no entanto, pode exigir uso de máquinas com maior poder de processamento.
+III.	 Aumentar o número de unidades de processamento (neurônios) nas camadas pode levar a uma
+piora na acurácia, além de diminuir o tempo de treinamento da rede.
+IV.	 Aumentar o número de amostras de treinamento é uma alternativa que pode levar a uma melhora
+na acurácia, apesar de aumentar o tempo de treinamento da rede.
+V.	 Fazer uso de redes recorrentes é uma alternativa que pode levar a uma melhora na acurácia, no
+entanto, pode exigir uso de máquinas com maior poder de processamento.
+É correto apenas o que se afirma em
+A	 I e IV.
+B	 I e V.
+C	 II e III.
+D	 II e IV.
+E	 III e V.
+Entrada (X)
+Pesos 1
+Pesos
+Pesos n
+Ajuste dos
+pesos
+Otimizador
+Camada de Entrada
+Camada Intermediária n
+Camada de Saída
+Saídas Previstas (Y’)
+Saídas Reais (Y)
+Função de Perda
+...
+S
+*R02202120*
+21
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+8 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 22 | questão 13
+O desenvolvimento de sistemas iterativo e evolutivo é uma abordagem que estabelece ciclos de
+desenvolvimento, com duração fixa, chamados iterações. O produto de cada iteração é um sistema parcial,
+executável, testável e integrável. Cada iteração inclui suas próprias atividades de análises de requisitos,
+projeto, implementação e teste. O ciclo de vida iterativo é baseado em refinamentos e incrementos
+sucessivos de um sistema por meio de múltiplas iterações, com realimentação e adaptação cíclicas como
+principais propulsores para convergir para um sistema adequado.
+CRAIG, L. Utilizando UML e Padrões: Uma Introdução à Análise e ao Projeto Orientados a Objetos. 3. ed.
+Porto Alegre: Bookman, 2007 (adaptado).
+Considerando o texto apresentado, assinale a opção correta sobre o desenvolvimento iterativo e evolutivo.
+A	 A mudança nos requisitos do sistema é algo que gera atraso no desenvolvimento, por isso é
+aconselhável evitá-la.
+B	 O ciclo de desenvolvimento possui duração fixa, porém, durante o desenvolvimento, poderá ser
+alterado no caso de sistemas críticos.
+C	 O teste de usabilidade deve ser realizado no último ciclo, pois será o momento em que o usuário
+consegue testar todas as funcionalidades.
+D	 O subsistema gerado pela implementação dos requisitos no fim de uma iteração poderá ser utilizado
+pelo cliente como protótipo.
+E	 O documento de teste de usabilidade deve contemplar os critérios de acessibilidade para atender a
+todos os usuários do sistema.
+Área livre
+*R02202122*
+23
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+9 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 25 | questão 16
+Em 1938, o matemático americano Claude Shannon notou o paralelismo entre a lógica proposicional e
+a lógica dos circuitos e percebeu que a álgebra booleana teria um papel importante na sistematização
+deste ramo da eletrônica. Cada um dos conetivos básicos da lógica são instâncias das operações básicas
+da álgebra booleana (“+”, “.” e ” ’ ”). Expressões booleanas combinando operações e variáveis podem ser
+usadas para representar circuitos combinacionais formados por portas lógicas.
+GERSTING, J. L. Mathematical Structures for Computer Science. New York: W. H. Freeman and Company, 2002.
+A figura a seguir apresenta as portas básicas.
+Porta “não” (not)
+Porta “ou” (or)
+Porta “e” (and)
+A partir das informações apresentadas, considere o circuito combinacional da figura a seguir.
+X¹
+X²
+X³
+Qual das alternativas apresenta a expressão booleana correspondente?
+A	 (X3 . X2’) + X1’
+B	 (X3 . (X2’) + (X1’))’
+C	 ((X3 . X2)’ + X1’)’
+D	 (X3 . X2)’ + X1’
+E	 ((X3 . X2’)’ + X1’)’
+*R02202125*
+26
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+10 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 27 | questão 18
+As técnicas de aprendizado de máquinas empregam um princípio de inferência denominado indução,
+no qual é possível obter conclusões genéricas a partir de um conjunto particular de exemplos.
+Estas técnicas de aprendizados indutivos podem ser divididas em dois principais tipos: os supervisionados
+e os não supervisionados. No aprendizado supervisionado é fornecida uma referência do objetivo a ser
+alcançado, isto é, um treinamento com o conhecimento do ambiente. Diferentemente do aprendizado
+supervisionado, o não supervisionado não utiliza referências, ou seja, não ocorre um treinamento com o
+conhecimento do ambiente.
+PELLUCCI P. R. S. et al. Utilização de técnicas de aprendizado de máquina no reconhecimento de entidades nomeadas no português.
+Belo Horizonte. E-xacta, v. 4, n. 1, p. 73-81, 2011 (adaptado).
+Considerando as informações do texto, avalie as afirmações a seguir.
+I.	 A regressão linear é um exemplo de modelo baseado no aprendizado supervisionado.
+II.	 A diferença entre a saída desejada e a saída gerada é o valor do erro de um aprendizado não
+supervisionado.
+III.	 O aprendizado não supervisionado é mais utilizado quando o entendimento dos dados é feito por
+meio de reconhecimento de padrões.
+IV.	 O aprendizado supervisionado é capaz de tomar decisões precisas ao receber novos dados a
+partir de um treinamento com dados conhecidos.
+É correto apenas o que se afirma em
+A	 I e III.
+B	 II e III.
+C	 II e IV.
+D	 I, II e IV.
+E	 I, III e IV.
+*R02202127*
+28
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+11 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 29 | questão 20
+Observe o código abaixo escrito na linguagem C.
+	1
+#include <stdio.h>
+ 2
+#define TAM 10
+	3
+int funcaol(int vetor[], int v){
+	4
+
+int i;
+ 5
+
+for (i = 0; i < TAM; i++){
+	6
+
+if (vetor[i] == v)
+	7
+
+return i;
+	8
+}
+	9
+return -1;
+	10
+}
+	11 	 int funcao2(int vetor[], int v, int i, int f){
+	12
+
+int m = (i + f) / 2;
+	13
+
+if (v == vetor[m])
+	14
+
+return m;
+	15
+if (i >= f)
+	16
+
+return -1;
+	17
+if (v > vetor[m])
+	18
+
+return funcao2(vetor, v, m+l, f);
+	19
+else
+	20
+
+return funcao2(vetor, v, i, m-1);
+	21
+}
+	22
+int main(){
+ 23
+
+int vetor[TAM] = {1, 3, 5, 7, 9, 11, 13, 15, 17, 19};
+ 24
+
+printf(“%d - %d”, funcao1(vetor, 15), funcao2(vetor, 15, 0, TAM-1));
+	25
+
+return 0;
+	26
+}
+A respeito das funções implementadas, avalie as afirmações a seguir.
+I.	 O resultado da impressão na linha 24 é: 7 - 7.
+II.	 A função funcao1, no pior caso, é uma estratégia mais rápida do que a funcao2.
+III.	 A função funcao2 implementa uma estratégia iterativa na concepção do algoritmo.
+É correto o que se afirma em
+A	 I, apenas.
+B	 III, apenas.
+C	 I e II, apenas.
+D	 II e III, apenas.
+E	 I, II e III.
+*R02202129*
+30
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+12 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 32 | questão 23
+O uso da estrutura de dados tipo Árvore Binária de Busca é uma técnica fundamental de programação.
+Uma árvore binária é um conjunto finito de elementos que está vazio ou é particionado em três
+subconjuntos, a saber: 1) raiz da árvore - elemento inicial (único), 2) subárvore da esquerda - se vista
+isoladamente compõe outra árvore e 3) subárvore da direita - se vista isoladamente compõe outra árvore.
+A árvore pode não ter qualquer elemento (árvore vazia). A definição de árvore é recursiva e, devido a
+isso, muitas operações sobre árvores binárias utilizam recursão. Sendo “A” a raiz de uma árvore binária
+e “B” a raiz de sua subárvore esquerda ou direita, é dito que “A” é pai de “B” e que “B” é filho de “A”.
+Um elemento sem filhos é chamado de folha. A altura da árvore é o número de elementos encontrados
+no caminho descendente mais longo que liga a sua raiz até uma folha.
+Uma Árvore de Busca Binária é uma árvore binária especializada, na qual a informação que o elemento
+filho esquerdo possui é numericamente menor que a informação do elemento pai. De forma análoga,
+a informação que o elemento filho direito possui é numericamente maior ou igual à informação do
+elemento pai. O objetivo de organizar dados em Árvores Binárias de Busca é facilitar a tarefa de encontrar
+um determinado elemento. O percurso completo de uma árvore binária consiste em visitar todos os
+elementos desta árvore, segundo algum critério, a fim de processá-los. Três formas são bem conhecidas
+para a realização deste percurso: 1) pré-ordem, 2) em-ordem e 3) pós-ordem. A figura a seguir mostra um
+exemplo de árvore binária.
+J
+O
+R
+L
+D
+A
+K
+M
+Figura – Exemplo de Árvore Binária
+LAUREANO, M. A. P. Estrutura de Dados com Algoritmos. São Paulo: Brasport, 2008. p. 126, 129, 136 (adaptado).
+Considerando o texto e a figura apresentados e que a seguinte lista de elementos numéricos:
+(27, 34, 40, 18, 23, 5, 25, 36, 10, 7, -2) seja totalmente transferida para uma estrutura de Árvore Binária de
+Busca, inicialmente vazia, elemento a elemento, da esquerda para a direita, assinale a alternativa correta.
+A	A árvore resultante terá 5 níveis de altura, com 6 elementos à esquerda da raiz principal (inicial)
+e 4 elementos à direita.
+B	 O percurso da árvore em Pré-ordem irá processar os elementos na seguinte ordem (do primeiro ao
+último): -2, 7, 10, 5, 25, 23, 18, 36, 40, 34, 27.
+C	 O percurso da árvore em Em-ordem irá processar os elementos na seguinte ordem (do primeiro ao
+último): -2, 5, 7, 10, 18, 23, 25, 27, 34, 36, 40.
+D	 O percurso da árvore em Pós-ordem irá processar os elementos na seguinte ordem (do primeiro ao
+último): 27, 18, 5, -2, 10, 7, 23, 25, 34, 40, 36.
+E	 O número máximo de elementos que essa árvore poderá ter com 10 níveis será de 1 024 elementos.
+*R02202132*
+33
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: ['D)', 'A) K M Figura – Exemplo de Árvore Binária LAUREANO, M. A. P. Estrutura de Dados com Algoritmos. São Paulo: Brasport, 2008. p. 126, 129, 136 (adaptado). Considerando o texto e a figura apresentados e que a seguinte lista de elementos numéricos: (27, 34, 40, 18, 23, 5, 25, 36, 10, 7, -2) seja totalmente transferida para uma estrutura de Árvore Binária de Busca, inicialmente vazia, elemento a elemento, da esquerda para a direita, assinale a alternativa correta. A\tA árvore resultante terá 5 níveis de altura, com 6 elementos à esquerda da raiz principal (inicial) e 4 elementos à direita. B\t O percurso da árvore em Pré-ordem irá processar os elementos na seguinte ordem (do primeiro ao último): -2, 7, 10, 5, 25, 23, 18, 36, 40, 34, 27. C\t O percurso da árvore em Em-ordem irá processar os elementos na seguinte ordem (do primeiro ao último): -2, 5, 7, 10, 18, 23, 25, 27, 34, 36, 40. D\t O percurso da árvore em Pós-ordem irá processar os elementos na seguinte ordem (do primeiro ao último): 27, 18, 5, -2, 10, 7, 23, 25, 34, 40, 36. E\t O número máximo de elementos que essa árvore poderá ter com 10 níveis será de 1 024 elementos. *R02202132* 33 CIÊNCIA DA COMPUTAÇÃO']
+======================================================================
+
+13 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 34 | questão 25
+A computação em nuvem (cloud computing) pode ser definida como a infraestrutura de comunicação
+representada por vários servidores web, responsáveis por armazenar dados e aplicações, em que cada
+parte desta infraestrutura é provida como um serviço e estes são normalmente alocados em centros
+de dados, utilizando hardware compartilhado para computação e armazenamento. Segundo o Instituto
+Nacional de Padrões e Tecnologia (NIST), um modelo de Computação em Nuvem deve apresentar
+5 características essenciais, 3 modelos de serviço e 4 modelos de implantação. As características essenciais
+são: self-service sob demanda, acesso à rede ampla, pooling de recursos, elasticidade rápida e serviço
+medido. Os modelos de serviços são: Software como um Serviço (SaaS), Plataforma como um Serviço
+(PaaS) e Infraestrutura como um Serviço (IaaS) e os modelos de implantação são: Nuvem Privada,
+Nuvem Pública, Nuvem Comunidade e Nuvem Híbrida.
+Considerando as informações apresentadas, avalie as afirmações a seguir.
+I.	 No modelo SaaS, o usuário não precisa adquirir ou realizar upgrade de hardware para rodar as
+aplicações, não administra ou controla a infraestrutura subjacente e as atualizações de software
+são de responsabilidade do provedor do serviço em nuvem.
+II.	 A elasticidade é a capacidade de aumentar ou diminuir de forma automática o tempo de
+disponibilidade dos recursos computacionais que foram provisionados contratualmente para
+cada usuário.
+III.	 A Nuvem Comunidade tem como objetivo gerenciar os recursos computacionais pertencentes a
+cada uma das organizações participantes de uma comunidade de organizações para compartilhar
+a infraestrutura de software e hardware entre todos.
+IV.	 No modelo IaaS, o usuário não administra ou controla a infraestrutura da nuvem, mas tem controle
+sobre os sistemas operacionais, armazenamento e aplicativos implantados.
+É correto apenas o que se afirma em
+A	 I e II.
+B	 I e IV.
+C	 II e III.
+D	 I, III e IV.
+E	 II, III e IV.
+Área livre
+*R02202134*
+35
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+14 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 36 | questão 28
+A figura 1 ilustra um pipeline com cinco unidades, também denominadas estágios. O estágio 1 busca
+a instrução na memória e a coloca em um buffer até que ela seja necessária. O estágio 2 decodifica
+a instrução, determina seu tipo e de quais operandos ela necessita. O estágio 3 localiza e busca os
+operandos, seja nos registradores, seja na memória. O estágio 4 é que realiza o trabalho de executar
+a instrução, normalmente fazendo os operandos passar pelo caminho de dados. Por fim, o estágio 5
+escreve o resultado de volta no registrador adequado. Na figura 2, vemos como o pipeline funciona em
+função do tempo. Durante o ciclo de relógio 1, o estágio S1 está trabalhando na instrução 1, buscando-a
+na memória. Durante o ciclo 2, o estágio S2 decodifica a instrução 1, enquanto o estágio S1 busca a
+instrução 2. Durante o ciclo 3, o estágio S3 busca os operandos da instrução 1, o estágio S2 decodifica a
+instrução 2, e o estágio S1 busca a terceira instrução. Durante o ciclo 4, o estágio S4 executa a instrução
+1, S3 busca os operandos para a instrução 2, S2 decodifica a instrução 3 e S1 busca a instrução 4.
+Por fim, durante o ciclo 5, S5 escreve (grava) o resultado da instrução 1 de volta no registrador,
+enquanto os outros estágios trabalham nas instruções seguintes.
+*R02202136*
+37
+CIÊNCIA DA COMPUTAÇÃO
+Unidade de
+busca de
+instrução
+S1
+S1 :
+Figura 1 - Pipeline de 5 estágios.
+...
+1
+2
+3
+4
+5
+6
+Figura 2 - Estado de cada estágio como uma função do tempo. São ilustrados 9 ciclos do relógio.
+Tempo
+7
+8
+9
+S2 :
+S3 :
+S4 :
+S5 :
+S2
+S3
+S4
+S5
+Unidade de
+decodiﬁcação
+de instrução
+Unidade de
+busca de
+operando
+Unidade de
+execução de
+instrução
+Unidade
+de
+Gravação
+1
+2
+1
+3
+2
+1
+4
+5
+3
+2
+1
+4
+3
+2
+1
+6
+5
+4
+3
+2
+7
+6
+5
+4
+3
+8
+7
+6
+5
+4
+9
+8
+7
+6
+5
+TANENBAUM, A. S. Organização Estruturada de Computadores. 5. ed. São Paulo: Pearson Prentice Hall, p. 35, 2007 (adaptado).
+Considerando o modelo teórico do pipeline apresentado, avalie as afirmações a seguir.
+I.	 Uma falta na busca de instrução (nenhuma instrução buscada), em determinado ciclo, causará
+uma bolha (ausência de instrução útil) no estágio S1, e essa bolha percorrerá todos os estágios
+seguintes, um após o outro, nos próximos 4 ciclos, até ser eliminada do pipeline.
+II.	 Cada instrução leva 5 ciclos para ser executada, mas se alguma instrução não precisar passar por
+determinado estágio, ela poderá percorrer o pipeline em um número menor de ciclos, por exemplo,
+se a instrução não possuir operandos ela não precisará passar pelo estágio S3 e assim poderá ser
+movida diretamente para o estágio S4.
+III.	 Dispondo de cache de dados separada da cache de instruções, o estágio S1 busca instruções na
+cache de instruções e dados na cache de dados.
+IV.	 Dispondo de BTB (branch target buffer), após a busca de uma instrução de desvio condicional,
+as instruções seguintes podem ser buscadas e colocadas no pipeline, o que evita bolhas em seus
+vários estágios.
+É correto apenas o que se afirma em
+A	 I e II.
+B	 I e IV.
+C	 III e IV.
+D	 I, II e III.
+E	 II, III e IV.
+*R02202137*
+38
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+15 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 39 | questão 30
+Um compilador é um software que traduz um programa descrito em uma linguagem de alto nível para
+um programa equivalente em código de máquina para um processador. Em geral, um compilador não
+produz diretamente o código de máquina, mas sim, um programa em linguagem simbólica (assembly)
+semanticamente equivalente ao programa em linguagem de alto nível. O programa em linguagem
+simbólica é, então, traduzido para o programa em linguagem de máquina através de montadores.
+Para realizar esta tarefa, o compilador executa a análise léxica, sintática e semântica do código-fonte
+do programa que está sendo executado em linguagem abstrata para depois gerar o código de máquina.
+BRANCO, G. A. Jr.; TAMAE, R. Y. Uma breve introdução ao estudo e implementação de compiladores.
+Revista Científica Eletrônica de Psicologia. Ano V, n. 08, fev. 2008 (adaptado).
+Considerando as informações do texto, avalie as afirmações a seguir.
+I.	 O analisador sintático tem a função de verificar se a sequência de símbolos gerada pelo analisador
+léxico compõe um programa válido ou não.
+II.	 Na análise léxica, o analisador irá identificar cada símbolo que tenha significado para linguagem,
+gerando a mesma classificação para Java, Pascal ou outra linguagem.
+III.	 O analisador semântico utiliza o código fonte para verificar incoerências quanto ao significado das
+construções implementadas.
+IV.	 A fase de otimização do código procura melhorar o código intermediário, visando um código de
+máquina mais rápido em termos de execução.
+É correto apenas o que se afirma em
+A	 I e IV.
+B	 II e III.
+C	 II e IV.
+D	 I, II e III.
+E	 I, III e IV.
+Área livre
+*R02202139*
+40
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+16 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 42 | questão 33
+A linguagem PROLOG pertence ao paradigma da programação lógica, no qual a lógica proposicional e
+algorítmica pode ser expressa na forma de descritores de fatos e regras de produção de respostas. No contexto
+da árvore genealógica de uma família, analise a seguinte base de fatos descrita em linguagem Prolog.
+paide(ana,francisco).
+paide(maria,francisco).
+paide(luiz,francisco).
+maede(jose,maria).
+maede(angelica,ana).
+paide(luiza,luiz).
+paide(joaquim,luiz).
+homem(francisco).
+homem(jose).
+homem(luiz).
+homem(joaquim).
+mulher(ana).
+mulher(maria).
+mulher(angelica).
+mulher(luiza)
+Qual regra lógica de produção está corretamente escrita para verificar uma das situações lógicas em que
+duas pessoas são irmãs?
+A	 saoirmas(X,Y):-paide(X,P), paide(Y,P), X\=Y.
+B	 saoirmas(X,Y):-paide(X,P), paide(Y,P), X\=Y, mulher(X).
+C	 saoirmas(X,Y):-paide(X,P), paide(Y,P), X\=Y, mulher(X,Y).
+D	 saoirmas(X,Y):-paide(X,P), paide(Y,P), X\=Y, mulher(X), mulher(Y).
+E	 saoirmas(X,Y):-paide(X,P), maede(Y,M), X\=Y, mulher(X), mulher(Y).
+Área livre
+*R02202142*
+43
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+17 | 2021_PV_bacharelado_ciencia_computacao.pdf | página 43 | questão 35
+Um sistema distribuído é aquele no qual os componentes de hardware ou software, localizados em
+computadores interligados em rede, comunicam-se e coordenam suas ações apenas enviando mensagens
+entre si.
+COULOURIS, G. et al. Sistemas distribuídos: conceitos e projeto. 5. ed., Porto Alegre: Bookman, 2013 (adaptado).
+Com base na definição apresentada e nos conceitos básicos de sistemas distribuídos, assinale a opção correta.
+A	 A existência de um relógio físico local sincronizado com um relógio global é o que permite aos usuários
+de um sistema distribuído trocarem mensagens de forma coordenada.
+B	 A falha de um componente em um sistema distribuído peer-to-peer causa a interrupção de todos os
+demais componentes até o seu retorno.
+C	 O compartilhamento dos recursos distribuídos entre computadores interligados por uma rede
+é possível desde que os dispositivos sejam homogêneos em termos de hardware e software.
+D	 A adição de novos dispositivos em um sistema distribuído para atender a uma demanda temporária
+ou crescente está ligada à característica de escalabilidade do sistema.
+E	 A possibilidade de vários clientes acessarem de forma concorrente um mesmo recurso compartilhado
+em um servidor é resultado do alto nível de transparência do sistema.
+*R02202143*
+44
+CIÊNCIA DA COMPUTAÇÃO
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+18 | 2023_PV_fisioterapia.pdf | página 2 | questão 1
+Na publicação Síntese de Indicadores Sociais, divulgada pelo Insti tuto Brasileiro de Geografi a
+e Estatí sti ca (IBGE) em 2022, é sistemati zado um conjunto de informações sobre a realidade
+social brasileira. Os indicadores ilustram a heterogeneidade da sociedade sob a perspecti va das
+desigualdades sociais e, de modo geral, demonstram que todas as Grandes Regiões do Brasil
+registraram aumento da extrema pobreza em 2021. Pelos critérios do Banco Mundial, cerca de 29,4%
+da população do Brasil estavam em situação de pobreza e 8,4%, de extrema pobreza, sendo esses os
+maiores percentuais de ambos os grupos desde o início da série, em 2012. O índice de Gini, indicador
+que permite analisar o nível de igualdade ou desigualdade de uma região ou de um país, teve seu
+valor elevado e ati ngiu o segundo maior patamar da série. Com esses resultados, o Brasil permanece
+entre os países mais desiguais do mundo. Além disso, a urbanização desigual e acelerada resultou na
+expansão e no agravamento de diversos problemas socioambientais. São evidentes as desigualdades
+territoriais no acesso a áreas com infraestrutura adequada nas cidades brasileiras. É na periferia,
+marcada pela estrati fi cação e segregação socioespacial, que se consolida a exclusão da população
+vulnerabilizada socioeconomicamente.
+ Disponível em: htt ps://agenciadenoti cias.ibge.gov.br/agencia-noti cias/2012-agencia-de-noti cias/noti cias/
+35687-em-2021-pobreza-tem-aumento-recorde-e-ati nge-62-5-milhoes-de-pessoas-maior-nivel-desde-2012.
+Acesso em: 9 jun. 2023 (adaptado).
+ A parti r das ideias apresentadas no texto, faça o que se pede nos itens a seguir.
+a)  Explique a relação entre o perfi l da população brasileira ati ngida pelas desigualdades sociais nas
+cidades e os fenômenos de risco socioambiental. (valor: 5,0 pontos)
+b)  Apresente duas propostas que possam ser desenvolvidas em bairros periféricos com condições
+habitacionais precárias, de forma a serem minimizados os riscos socioambientais, e que envolvam
+ação governamental e parti cipação da comunidade. (valor: 5,0 pontos)
+RASCUNHO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+*r1620232*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+3
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+19 | 2023_PV_fisioterapia.pdf | página 4 | questão 2
+O crescimento das cidades promove o aumento da demanda por serviços de água tratada, esgotamento
+sanitário, manejo das águas pluviais, limpeza urbana e coleta de resíduos sólidos. No Brasil, o processo
+de urbanização ocorreu de forma rápida e desigual, o que resultou no agravamento de injusti ças sociais
+e econômicas. Os serviços de saneamento básico considerados direitos humanos fundamentais não são
+acessíveis a uma parcela signifi cati va da população, principalmente àquela em que se concentram os
+segmentos populacionais em situação de vulnerabilidade.
+ O atendimento integral e universalizado junto às populações periféricas e em situação de
+vulnerabilidade consti tui um grande desafi o, por demandar políti cas públicas e investi mentos
+subsidiados e permanentes.
+Disponível em: htt ps://www.periodicos.unimontes.br/index.php/verdegrande/ arti cle/view/6018.
+Acesso em: 22 jun. 2023 (adaptado) .
+ Acerca do saneamento básico no Brasil, avalie as afi rmações a seguir.
+I.  A grave desigualdade social, evidenciada pela segregação nos espaços urbanos, é uma das
+barreiras para a universalização do acesso aos serviços de saneamento básico.
+II.  O serviço de abastecimento de água no Brasil situa-se no mesmo patamar de fornecimento e de
+infraestrutura que o sistema de coleta e tratamento do esgoto.
+III.  A universalização do acesso aos serviços de saneamento básico requer investi mentos em
+políti cas públicas e em tecnologias sociais que priorizem a democrati zação e o atendimento às
+populações em situação de vulnerabilidade.
+IV.  O aumento da incidência de doenças transmiti das pela água resulta não somente da
+inadequação dos serviços de saneamento, mas também da precariedade das condições de
+moradia da população em situação de vulnerabilidade.
+ É correto apenas o que se afi rma em
+A  I e II.
+B  I e IV.
+C  II e III.
+D  I, III e IV.
+E  II, III e IV.
+*r1620234*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+5
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+20 | 2023_PV_fisioterapia.pdf | página 7 | questão 5
+Os seguintes ícones foram uti lizados em um estudo realizado por um grupo de trabalho de
+monitoramento da relação das mulheres com a mobilidade urbana na cidade de São Paulo. Na pesquisa,
+perguntou-se às mulheres como elas se senti am nas situações representadas por tais imagens.
+As respostas relati vas a cada ti po de mobilidade urbana são apresentadas a seguir.
+Atenta
+Desconfortável
+Livre
+Apertada
+Em alerta
+Observada
+Um pouco mais segura
+Atenta aos assédios
+Nem ﬁco, tenho medo
+Ansiosa
+Péssima
+Cansada
+Insegura
+Não ando
+Insegura
+Desconﬁada
+Passo correndo
+Em pânico
+Ando a pé
+Ando de bicicleta
+Pego o ônibus
+Ando de Metrô
+Ando de trem
+Frequento o
+espaço público
+ Coleti vo Fórum Regional das Mulheres da Zona Norte, Rede MÁS, Sampapé! (2018). Relatório de Análises,
+Resultados e Recomendações. Projeto Mulheres Caminhantes! Auditoria de Segurança de Gênero
+e Caminhabilidade Terminal Santana, São Paulo, SP (adaptado).
+ Considerando o estudo apresentado e relacionando o trabalho de monitoramento social das
+necessidades de mulheres no contexto urbano aos pressupostos do direito à cidade, avalie as
+afi rmações a seguir.
+I.  A predominância de comentários negati vos indica o medo generalizado que as mulheres
+sentem ao se deslocarem ati vamente pela cidade, inclusive quanto à percepção de seu corpo no
+espaço urbano.
+II.  Os comentários negati vos sobre os modos coleti vos de transporte estão relacionados à lotação
+nesses meios e a situações de assédio, tendo sido o metrô avaliado como um espaço um pouco
+mais seguro para as mulheres, em comparação com outras formas de mobilidade.
+III.  Os comentários negati vos refl etem a percepção das mulheres quanto ao perigo a que se expõem
+e sugerem que o medo relacionado à vulnerabilidade de gênero aponta para uma geografi a
+parti cular nas cidades, em que os meios de transporte afetam os movimentos roti neiros das
+mulheres no espaço urbano.
+ É correto o que se afi rma em
+A  I, apenas.
+B  III, apenas.
+C  I e II, apenas.
+D  II e III, apenas.
+E  I, II e III.
+*r1620237*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+8
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+21 | 2023_PV_fisioterapia.pdf | página 9 | questão 7
+No Brasil, os idosos têm sido cada vez mais obrigados a permanecer no trabalho formal ou informal,
+mesmo após a aposentadoria, visto que os recursos provenientes desta, na maioria dos casos,
+são insufi cientes para a manutenção dos indivíduos. Um fator que pode ter agravado essa situação foi
+a aprovação da reforma previdenciária de 2019, que modifi cou as regras de idade e contribuição para o
+acesso ao direito ao benefí cio da aposentadoria. Tal mudança pode ter resultado em um número ainda
+maior de idosos que disputam com as populações jovens e com sistemas de automação, no mercado
+atual, o trabalho precarizado. Essa situação contribui para o acirramento do preconceito contra essa
+faixa etária, denominado etarismo.
+ Considerando o texto apresentado, avalie as afi rmações a seguir.
+I.  O conceito de etarismo fundamenta-se no fato de os idosos terem capacidade de
+trabalho reduzida e imporem custo elevado à previdência social, o que compromete a sua
+sustentabilidade econômica.
+II.  As ações legislati vas que visem ao prolongamento do tempo de atuação da população idosa no
+mercado de trabalho devem ser acompanhadas por uma políti ca de promoção da saúde e da
+qualidade de vida.
+III.  As ações intergeracionais no mercado de trabalho têm como premissa o desenvolvimento de
+tecnologias que dotem o idoso de capacidade de trabalho equivalente à de seus colegas jovens.
+ É correto o que se afi rma em
+A  II, apenas.
+B  III, apenas.
+C  I e II, apenas.
+D  I e III, apenas.
+E  I, II e III.
+*r1620239*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+10
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+22 | 2023_PV_fisioterapia.pdf | página 12 | questão 2
+TEXTO 1
+Em 2020, o mundo vivenciou a pandemia de Covid-19, que provocou milhares de mortes no Brasil e trouxe
+consequências que repercutem até os dias de hoje. Estudos demonstraram que pacientes sobreviventes
+da Covid-19, mesmo com quadros leves a moderados, apresentaram uma associação complexa de
+sintomas cognitivos, psicológicos e motores, que passou a ser chamada de Síndrome Pós-Covid-19.
+O conceito dessa síndrome foi categorizado da seguinte forma: (1) Covid-19 sintomática, subaguda
+ou contínua, cujos sintomas e anormalidades estão presentes em um período de 4 a 12 semanas
+além da Covid-19 aguda e (2) Fase crônica ou Síndrome-Pós-Covid-19/Long Covid, cujos sintomas e
+anormalidades persistem além de 12 semanas do início da Covid-19 aguda e que não são atribuíveis a
+diagnósticos alternativos.
+PASQUALOTO, A. S. et al. Recomendações para reabilitação funcional de pacientes pós-COVID-19.
+CREFITO 5/ASSOBRAFIR, 2021 (adaptado).
+TEXTO 2
+Um homem com 45 anos de idade, hipertenso e obeso, permaneceu internado em uma unidade
+hospitalar por quatro meses, necessitando de ventilação mecânica prolongada devido a quadro grave de
+Covid-19. Na alta hospitalar, apresentava fibrose em 30% da área pulmonar com distúrbio ventilatório
+restritivo, tendo sido encaminhado imediatamente para um serviço de reabilitação funcional.
+Na avaliação fisioterapêutica, foi identificada diminuição da força muscular respiratória e perda de
+massa muscular generalizada, principalmente em membros inferiores, necessitando de auxílio para
+marcha. Apresentava, ainda, distúrbio do sono, déficit de memória e alteração do paladar. O paciente
+referiu estar muito ansioso para melhorar e poder voltar a frequentar a igreja, entretanto relatou sentir
+muita falta de ar durante pequenos deslocamentos e que a igreja é distante da sua casa.
+Com base no caso clínico apresentado e levando em consideração a funcionalidade humana,
+identifique as três principais limitações desse paciente e, para cada uma delas, aponte um método de
+avaliação e uma conduta fisioterapêutica a serem realizados. (valor: 10,0 pontos)
+RASCUNHO
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+COMPONENTE ESPECÍFICO
+*r16202312*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+13
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+23 | 2023_PV_fisioterapia.pdf | página 14 | questão 11
+A insuficiência cardíaca crônica (IC) é uma síndrome complexa caracterizada pela redução do débito
+cardíaco em relação às necessidades metabólicas do organismo bem como por alterações metabólicas e
+do eixo neuro-hormonal. Sintomas como fadiga muscular e dispneia são notórios, e os testes de esforço
+são amplamente utilizados para a avaliação da capacidade funcional, o prognóstico e a eficácia das
+intervenções terapêuticas nessa síndrome. O teste de caminhada de seis minutos (TC6), por sua ampla
+disponibilidade e facilidade de execução, tem sido utilizado, cada vez mais, como uma alternativa para
+avaliar a capacidade funcional de pacientes com IC.
+CARVALHO, E. E. V. et al. Insuficiência cardíaca: comparação entre o teste de caminhada de seis minutos e
+o teste cardiopulmonar. Arquivos Brasileiros de Cardiologia, v. 97, n. 1, p. 59-64, 2011 (adaptado).
+Considerando o texto apresentado e as indicações, contraindicações e metodologia de execução
+do teste TC6, assinale a opção correta.
+A	 O TC6 deve ser realizado em um corredor contínuo ou circular, em ambiente fechado, para garantir
+a segurança do paciente e a compreensão completa dos comandos verbais, mesmo que existam
+condições de bom tempo e temperatura agradável ao ar livre.
+B	 No TC6, para garantir a qualidade e conferir maior segurança à prática, é fundamental o terapeuta
+registrar as variáveis e contabilizar o número de voltas percorridas, além de acompanhar o paciente
+no percurso, a fim de executar os comandos verbais adequados.
+C	 O TC6 pode ser realizado em pacientes que apresentam saturação de repouso menor que 80%,
+desde que sua execução ocorra com suplementação de oxigênio; para tanto, deve ser ajustado prévia
+e adequadamente o fluxo necessário para esse paciente atingir a saturação de oxigênio desejada.
+D	 No TC6, o paciente deve ser instruído a iniciar cada volta no corredor parando ou reduzindo a
+marcha, a fim de evitar riscos de quedas ou tropeços durante a execução do teste, pois, se uma
+dessas situações ocorrer, serão realizados menos passos, com consequente perda de distância final.
+E	 No TC6, são consideradas contraindicações que inviabilizam sua realização: o infarto agudo do
+miocárdio e angina estável nos 60 dias anteriores ao teste; a frequência cardíaca de repouso
+superior a 100 batimentos por minuto; a pressão arterial de repouso superior a 180 mmHg (sistólica)
+e/ou 100 mmHg (diastólica); e a arritmia cardíaca controlada.
+*r16202314*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+15
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+24 | 2023_PV_fisioterapia.pdf | página 17 | questão 14
+Segundo recomendação das Diretrizes Brasileiras de Ventilação Mecânica (2013), o diagnóstico
+fisioterapêutico deve preceder qualquer intervenção em pacientes sob assistência ventilatória.
+A fisioterapia em pacientes sob ventilação mecânica (VM) na unidade de terapia intensiva (UTI) deve ser
+implementada em regime de 24h, com benefícios na redução do tempo de VM, do tempo de internação
+em UTI, do custo hospitalar e da mortalidade.
+A qualidade da assistência está relacionada ao reconhecimento das alterações fisiológicas ocasionadas
+pelos diversos mecanismos fisiopatológicos, decorrentes das diferentes doenças pelas quais os
+pacientes criticamente enfermos são acometidos.
+Disponível em: https://cdn.publisher.gn1.link/jornaldepneumologia.com.br/pdf/ Cap_Suple_91_01.pdf.
+Acesso em: 29 maio 2023 (adaptado).
+Considerando as informações do texto apresentado e as especificidades terapêuticas da assistência
+ventilatória, avalie as afirmações a seguir.
+I.	 Nos pacientes com Doença Pulmonar Obstrutiva Crônica (DPOC), a VM tem o objetivo de
+promover a diminuição do trabalho da musculatura respiratória e a melhora dos distúrbios
+agudos da troca gasosa.
+II.	 Nos pacientes com Síndrome da Angústia Respiratória Aguda (SARA), é indicado usar a menor
+FiO2 possível, a fim de garantir SpO2 > 92%.
+III.	 Nos pacientes obesos, há um aumento da complacência pulmonar e da capacidade residual
+funcional, sendo, portanto, necessário um aumento do volume corrente ofertado na VM.
+IV.	 Nos pacientes com Esclerose Lateral Amiotrófica (ELA), quando a capacidade vital for menor que
+50% do previsto e houver fraqueza muscular respiratória, há critérios para indicação de início do
+suporte ventilatório.
+É correto apenas o que se afirma em
+A	 II.
+B	 I e III.
+C	 I, II e IV.
+D	 I, III e IV.
+E	 II, III e IV.
+*r16202317*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+18
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+25 | 2023_PV_fisioterapia.pdf | página 18 | questão 16
+Durante a pandemia de Covid-19, a fim de garantir a continuidade do atendimento aos pacientes e
+adotar medidas de distanciamento social para evitar a propagação do vírus, a equipe de fisioterapeutas
+de uma clínica decidiu que o teleatendimento em Fisioterapia poderia ser uma medida apropriada.
+Dada a publicação, pelo Conselho Federal de Fisioterapia e Terapia Ocupacional (COFFITO), da Resolução
+COFFITO n. 516/2020 – que dispõe sobre Teleconsulta, Telemonitoramento e Teleconsultoria no âmbito
+da Fisioterapia e da Terapia Ocupacional –, os fisioterapeutas puderam implementar na clínica o
+teleatendimento de forma adequada, respeitando as normas e diretrizes estabelecidas.
+Considerando as normas e diretrizes previstas pelo COFFITO acerca do teleatendimento em Fisioterapia,
+avalie as afirmações a seguir.
+I.	 No teleatendimento, uma das vantagens é a ampliação das opções de agendamento de
+consultas, o que torna o serviço mais flexível e acessível aos pacientes, em conformidade com as
+normas profissionais.
+II.	 No teleatendimento, o fisioterapeuta precisa assegurar que o paciente esteja ciente dos
+benefícios e limitações dessa modalidade, assim como deve oferecer orientações claras e
+objetivas sobre a segurança do ambiente onde a sessão será realizada.
+III.	 No teleatendimento, assim como no atendimento presencial, o fisioterapeuta está autorizado a
+realizar serviços de forma gratuita, sem a cobrança de honorários, cabendo a cada profissional a
+decisão quanto à graciosidade do atendimento.
+IV.	 No teleatendimento, é possível realizar uma teleconsulta assíncrona em alguns momentos da atenção
+fisioterapêutica, na qual o paciente envia previamente informações sobre sua condição clínica,
+e o fisioterapeuta as analisa e responde posteriormente.
+É correto apenas o que se afirma em
+A	 I e III.
+B	 I e IV.
+C	 II e III.
+D	 I, II e IV.
+E	 II, III e IV.
+*r16202318*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+19
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+26 | 2023_PV_fisioterapia.pdf | página 20 | questão 19
+Uma paciente de 60 anos de idade, em consulta médica, relatou amenorreia há cinco anos.
+O médico assistente, após analisar o resultado de sua densitometria óssea (BMD), prescreveu terapia
+de reposição hormonal (TRH) com suplementação de cálcio, encaminhando-a posteriormente para
+o grupo de fisioterapia na própria Unidade de Estratégia de Saúde da Família. O médico seguiu
+o protocolo estabelecido, que recomenda essa conduta para pacientes com menos de 5 anos de
+menopausa, sem TRH e com BMD < 1 T-score (osteopenia e marcadores aumentados).
+Considerando o caso clínico apresentado e aspectos correlatos, avalie as afirmações a seguir.
+I.	 O protocolo estabelecido está sendo preventivo, pois uma parte significativa da perda óssea
+ligada à idade ocorre entre os 5 e os 10 anos seguintes à instalação da menopausa, e tem como
+um dos fatores causadores o hipoestrogenismo.
+II.	 A prevenção da osteoporose deve ser iniciada na adolescência, com a prática de exercício físico
+regular, por favorecer a deposição de cálcio nos ossos.
+III.	 O efeito do estrógeno na osteoclastogênese é mediado por osteoblastos e/ou células do estroma
+da medula óssea, por meio de liberação ou inibição de citocinas.
+IV.	 O estrógeno aumenta o recrutamento de osteoclastos e/ou seus precursores, reduzindo, assim,
+o processo de osteopenia.
+V.	 Os exercícios físicos regulares, principalmente os resistidos, estimulam a produção de
+osteoclastos, prevenindo a osteoporose, e, por isso, devem ser prescritos logo após a menopausa.
+É correto apenas o que se afirma em
+A	 III e IV.
+B	 IV e V.
+C	 I, II e III.
+D	 I, II, III e V.
+E	 I, II, IV e V.
+*r16202320*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+21
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+27 | 2023_PV_fisioterapia.pdf | página 22 | questão 21
+Agravos à saúde como as pneumonias, devido às alterações provocadas pela própria senescência,
+são cada vez mais frequentes e impõem medidas específicas, tendo em vista a melhoria da qualidade
+de vida das pessoas assim atingidas. Portanto, conhecer as particularidades de saúde e adoecimento da
+população com mais de 60 anos de idade é extremamente importante para poder estabelecer condutas
+adequadas do ponto de vista preventivo, curativo ou de reabilitação.
+OLIVEIRA, G. M.; TRINDADE, J. L. A.; DIAS, A. S. Pneumonia em idosos. In: MORSCH, P.; PEREIRA, G. N.; BÓS, A. J. G.
+Fisioterapia em gerontologia. Porto Alegre: Rubio, 2018 (adaptado).
+Considerando as informações do texto, assinale a opção que descreve uma prática profissional do
+fisioterapeuta com valorização da integralidade e dos determinantes de saúde-doença em relação a
+pessoa idosa.
+A	 Avaliar a independência e a autonomia para atividades de vida diária, a rede de apoio social e outros
+aspectos da funcionalidade para estabelecer abordagens adequadas à saúde da pessoa idosa em
+equipes interprofissionais e colaborativas.
+B	 Propor instrumentos de avaliação baseados nos aspectos da estrutura e função do sistema
+respiratório para estabelecer condutas em nível de prevenção, tratamento ou reabilitação da pessoa
+idosa com infecções respiratórias.
+C	 Indicar a abordagem e intervenção nas deficiências agudas da estrutura e função do sistema
+respiratório da pessoa idosa a partir da realização de espirometria sistemática e de parâmetros
+respiratórios protocolares.
+D	 Conduzir a abordagem em ambulatório e hospital da pessoa idosa, com atenção centrada na história
+natural de progressão da pneumonia e nas complicações orgânicas com vistas à promoção da
+qualidade de vida.
+E	 Encaminhar aos setores responsáveis os problemas de saneamento, aposentadoria, moradia,
+transporte e outros que envolvam a relação intersetorial identificados no contexto da abordagem da
+pessoa idosa.
+*r16202322*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+23
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+28 | 2023_PV_fisioterapia.pdf | página 24 | questão 23
+Uma mulher com 57 anos de idade chegou ao serviço de fisioterapia com diagnóstico clínico de
+incontinência urinária mista. Relatou que realiza caminhada quatro vezes por semana e pilates duas
+vezes por semana. Na sua história obstétrica, informou ter tido uma filha em parto vaginal hospitalar
+com realização de episiotomia. Na história ginecológica, descreveu amenorreia há sete anos e negou
+antecedentes cirúrgicos. Por meio da análise do diário miccional, foi possível observar frequência
+miccional aumentada. A tabela a seguir apresenta o resultado da avaliação funcional do assoalho pélvico
+(PERFECT) da paciente.
+Parâmetros analisados da
+Escala PERFECT
+Resultados obtidos
+P (Power)
+2 (Escala de Força de Oxford)
+E (Endurance)
+2 segundos de manutenção da contração
+R (Repetition)
+3 contrações com duração satisfatória
+F (Fast)
+4 repetições rápidas
+Legenda: P = Força muscular (0 a 5); E = Manutenção da contração; R = Repetição das contrações mantidas;
+F = Número de contrações rápidas.
+Considerando o caso apresentado, a fisioterapeuta deve propor
+A	 reeducação miccional com redução dos intervalos entre as micções, acompanhado de um programa
+de ganho de força muscular abdominal.
+B	 eletroestimulação da musculatura do assoalho pélvico a fim de recrutar isoladamente as fibras
+do tipo II, responsáveis pelo suporte muscular.
+C	 fortalecimento das musculaturas abdominal, glútea e adutora, para que possam auxiliar a
+musculatura do assoalho pélvico a vencer o aumento da pressão intra-abdominal.
+D	 diminuição da frequência de realização das atividades físicas pela paciente para se submeter a um
+programa de fortalecimento das musculaturas de assoalho pélvico, glútea e adutora.
+E	 realização de exercícios para ganho de força e resistência muscular do assoalho pélvico, evoluindo,
+gradativamente, para exercícios de contração desses músculos em situações de aumento da
+pressão intra-abdominal.
+*r16202324*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+25
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+29 | 2023_PV_fisioterapia.pdf | página 27 | questão 26
+O termo “cirurgia plástica” descreve a técnica de modelagem tecidual, podendo ser realizada como um
+trabalho reconstrutivo pós-trauma, excisão de tecido doente ou correção de uma deformidade congênita.
+Nesse sentido, os enxertos cutâneos consistem em fatias de pele removidas de uma parte do corpo
+(área doadora) e aplicadas a uma superfície escoriada em outra parte (local receptor). Eles podem
+ser utilizados em qualquer parte do corpo em áreas onde houver danos por queimaduras, feridas por
+lacerações, ulcerações, úlceras de pressão, cânceres de pele ou cicatrizes contraturadas.
+Com base nos objetivos e no tratamento fisioterapêutico no campo das queimaduras e da cirurgia plástica,
+avalie as afirmações a seguir.
+I.	 A adequação do posicionamento do seguimento envolvido é um fator importante para evitar
+aderência do enxerto a tecidos subjacentes e deformidades da área enxertada.
+II.	 As técnicas de alongamento passivo e massoterapia podem ser utilizadas para as complicações
+que surgem no pós-operatório tardio, pois podem prevenir retrações adicionais da cicatriz e
+reduzir a dor e o desconforto.
+III.	 A realização de exercícios ativos para amplitude de movimento nas articulações afetadas deve
+ser instruída ao paciente, antes mesmo que o enxerto esteja estável.
+IV.	 A massagem, com movimentos pequenos e pouca pressão superficial, pode ser iniciada assim
+que o enxerto esteja estável e com as margens totalmente cicatrizadas.
+É correto apenas o que se afirma em
+A	 II.
+B	 I e III.
+C	 I, II e IV.
+D	 I, III e IV.
+E	 II, III e IV.
+*r16202327*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+28
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+30 | 2023_PV_fisioterapia.pdf | página 29 | questão 28
+A Fisioterapia contribui para o desenvolvimento de crianças com Síndrome de Down (SD), facilitando na
+aquisição das etapas neuropsicomotoras e na melhora do desempenho respiratório, além de promover
+melhor qualidade de vida. Para tanto, é necessário que a intervenção seja individualizada e acompanhada
+de orientações à família, levando-se em conta condições pessoais e ambientais.
+A respeito da atuação do fisioterapeuta no desenvolvimento de crianças com SD, assinale a opção correta.
+A	 Para desenvolver o controle cervical, deve ser orientado o estímulo ao brincar de prono com os
+cotovelos apoiados para promover a força dos músculos do complexo do ombro e dos extensores de
+cervical e de tronco superior.
+B	 Para minimizar o atraso no desenvolvimento neuromotor, a hipertonia e a frouxidão ligamentar,
+devem ser orientadas a realização de movimentos passivos, a inibição do padrão patológico e o
+alinhamento de tronco e cabeça.
+C	 Para adquirir maior coordenação motora e desenvolver a marcha, deve ser orientado o treino de
+marcha em esteira a partir dos 11 meses de idade, aconselhando-se os pais/cuidadores a incentivar
+a criança a fazê-lo de forma independente.
+D	 Para adquirir equilíbrio e controle postural, deve ser orientada a realização de fortalecimento
+muscular com carga, pois esses déficits estão relacionados à fraqueza muscular e podem influenciar
+a habilidade de realizar tarefas diárias, como a manutenção do equilíbrio e da marcha.
+E	 Para treinar o engatinhar, deve ser orientada a realização desse movimento de forma repetida,
+solicitando-se que o cuidador posicione e execute os movimentos pela criança sempre que necessário,
+pois o engatinhar para a criança com SD é a área da mobilidade que necessita de maior auxílio.
+*r16202329*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+30
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+31 | 2023_PV_fisioterapia.pdf | página 31 | questão 31
+Um rapaz com 32 anos de idade sofreu uma lesão do nervo fibular em membro inferior direito, devido a
+esmagamento em acidente automobilístico ocorrido há dois meses. Desde então, vem apresentando
+distúrbios motores e sensitivos relativos a essa lesão. Foi encaminhado para tratamento fisioterapêutico,
+pois foi identificada a presença de paresia e parestesia em perna direita.
+Com base no quadro descrito, assinale a opção que apresenta corretamente os movimentos que devem
+ser avaliados pelo fisioterapeuta por terem sido comprometidos nesse tipo de lesão.
+A	 Dorsiflexão de tornozelo e flexão de joelho.
+B	 Flexão do joelho e flexão plantar de tornozelo.
+C	 Dorsiflexão de tornozelo e extensão dos dedos.
+D	 Flexão plantar de tornozelo e flexão dos dedos.
+E	 Extensão do joelho e flexão plantar de tornozelo.
+*r16202331*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+32
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+32 | 2023_PV_fisioterapia.pdf | página 33 | questão 33
+A Política Nacional de Saúde da Pessoa Idosa (PNSPI), aprovada em 2006 pelo Ministério da Saúde,
+direciona medidas coletivas e individuais de saúde para a população idosa em consonância com os
+princípios e diretrizes do Sistema Único de Saúde, a fim de promover a recuperação, a autonomia e a
+independência da pessoa idosa. Essa população apresenta uma grande carga de doenças crônicas e
+incapacitantes, quando comparada a outros grupos etários. Entretanto, a incapacidade funcional e as
+limitações físicas não são consequências inevitáveis do envelhecimento. A prevalência da incapacidade
+aumenta com a idade, mas a idade sozinha não prediz incapacidade.
+Nesse contexto, a Fisioterapia exerce papel fundamental na atenção primária à saúde da pessoa idosa e
+tem como principal objetivo
+A	 avaliar as pessoas idosas da comunidade para, assim, prescrever tratamento fisioterapêutico
+individualizado.
+B	 realizar atendimento fisioterapêutico no domicílio visando a prevenção de incapacidades das
+pessoas idosas.
+C	 elaborar programa de tratamento fisioterapêutico visando corrigir as incapacidades decorrentes
+do envelhecimento.
+D	 acompanhar as pessoas idosas ao centro de reabilitação para tratar as incapacidades identificadas
+na sua avaliação.
+E	 propor ações de promoção do envelhecimento ativo e saudável, orientando a realização de
+atividades que possibilitem melhor qualidade de vida.
+*r16202333*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2VALIDINEP
+34
+Fisioterapia
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+33 | 2023_PV_fisioterapia.pdf | página 36 | questão 36
+Uma paciente com 45 anos de idade foi encaminhada para o tratamento fisioterapêutico ambulatorial
+após realização de cirurgia de Madden, linfonodectomia axilar direita, radioterapia e quimioterapia
+para tratamento de neoplasia mamária. Na avaliação, a fisioterapeuta observou redução da amplitude
+de movimento e aumento de 3 cm em dois pontos da perimetria do membro superior direito
+comparativamente aos do membro contralateral e sinal de Stemmer positivo, caracterizando linfedema.
+Constatou, ainda, ausência de escápula alada e redução da sensibilidade na região axilar e no terço
+superior interno do membro superior direito.
+Considerando o caso apresentado, avalie as afirmações a seguir.
+I.	 A fisioterapeuta deve realizar cinesioterapia com foco na flexão, extensão e abdução do ombro,
+principais movimentos comprometidos após essa cirurgia, que envolveu, entre outras ações,
+a retirada do músculo peitoral maior.
+II.	 A fisioterapia complexa descongestiva, composta por drenagem linfática manual, terapia
+compressiva, cinesioterapia e cuidados com a pele, deve ser o tratamento principal para o
+linfedema.
+III.	 A fisioterapeuta diagnosticou lesão do nervo torácico longo, portanto, deve incluir um protocolo
+de exercícios para reeducação sensitiva do membro superior direito.
+IV.	 A fisioterapeuta, na segunda fase do tratamento do linfedema, deve substituir a fisioterapia complexa
+descongestiva por taping e fotobiomodulação para a manutenção dos resultados alcançados.
+É correto apenas o que se afirma em
+A	 I.
+B	 II.
+C	 I e IV.
+D	 II e III.
+E	 III e IV.
+*r16202336*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+Fisioterapia
+37
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+34 | 2023_PV_fisioterapia.pdf | página 38 | questão 38
+O Acidente Vascular Encefálico (AVE), de ocorrência frequente, afeta geralmente a marcha
+dos pacientes. As alterações decorrentes do AVE contribuem para a piora da autoimagem e
+do bem-estar do indivíduo, limitando suas atividades e restringindo sua participação social.
+A marcha independente é um importante indicador de autonomia e qualidade de vida, e um dos principais
+objetivos terapêuticos na reabilitação de pacientes após AVE.
+SELVES C. et al. Gait rehabilitation after stroke: review of the evidence of predictors, clinical outcomes and
+timing for interventions. Acta Neurol Belg., v. 120, n. 4, p. 783-790,2020 (adaptado).
+Considerando a marcha de pacientes com hemiparesia após AVE, avalie as afirmações a seguir.
+I.	 A hiperextensão do joelho durante a fase de apoio, uma das alterações cinemáticas frequentes
+nesses pacientes, está relacionada à fraqueza do quadríceps apresentada por esses indivíduos.
+II.	 Os pacientes com hemiparesia após AVE apresentam um padrão de marcha com menor
+velocidade e menor gasto energético quando comparado ao de indivíduos saudáveis.
+III.	 O treino de condicionamento aeróbico e o treino do equilíbrio são elementos fundamentais para
+a reabilitação da marcha desses pacientes.
+IV.	 A marcha comunitária é considerada independente quando o paciente apresenta velocidade de
+marcha igual ou superior a 1,2 m/s em superfície plana, sem levar em conta outras variáveis.
+É correto apenas o que se afirma em
+A	 I e II.
+B	 I e III.
+C	 III e IV.
+D	 I, II e IV.
+E	 II, III e IV.
+*r16202338*
+VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023VALIDINEP2023
+VALIDINEP2023VALIDINEP2023VALIDIN3P2023VALIDINEP2023VALIDIN3P2VALIDINEP
+AVALIAÇÃo GLoBAL DA ProVA
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+35 | 2025_administracao_PV_1.pdf | página 2 | questão 1
+TEXTO 1
+Como resposta às mudanças climáticas, o Brasil tem ampliado o uso de fontes renováveis, como
+biocombustíveis e as fontes eólica e solar. No entanto, para criar uma trajetória progressiva de
+sustentabilidade ao longo do tempo, o País precisa considerar as relações socioeconômicas e ambientais,
+além das alterações na base tecnológica. Para isso, é fundamental considerar os impactos que a transição
+energética pode causar nas comunidades vulneráveis. Esses impactos podem ser positivos, mas também
+podem aprofundar as desigualdades vivenciadas por essas comunidades.
+Disponível em: https://www.epe.gov.br. Acesso em: 8 jun. 2025 (adaptado).
+TEXTO 2
+Iniciada em meados de 2021, a instalação de um parque solar no município de Santa Luzia passou a
+impactar a comunidade quilombola de Pitombeira, situada no município vizinho de Várzea, no semiárido
+paraibano. Moradores passaram a sentir os impactos do desmatamento da vegetação nativa da Caatinga:
+deslocamento e(ou) morte de animais silvestres; aumento do trânsito e de pessoas “de fora”; rachaduras
+de casas e cisternas, em razão das explosões que foram realizadas durante a instalação dos painéis solares.
+Conforme uma liderança quilombola, os impactos serão sentidos a curto, médio e longo prazo. Estima-se
+que 335 hectares de mata nativa de Caatinga tenham sido completamente desmatados para a construção do
+parque mencionado. Houve o aterramento de riachos, açudes e lagoas no interior das fazendas, associado
+a ações de compactação e impermeabilização do solo.
+CAVALCANTE, L. V. et al. As contradições da energia renovável no Semiárido: o caso da injustiça
+ambiental produzida por empreendimento de energia solar na Comunidade Quilombola
+Pitombeira (Paraíba – Brasil). Revista Nera, v. 28, n. 1, 2025 (adaptado).
+Com base nos Textos 1 e 2, assinale a opção que apresenta três fatores relativos à transição energética
+que agravam as condições de vida de comunidades vulneráveis.
+A	 Aumento descontrolado da fauna, perda de empregos e violação dos direitos humanos.
+B	 Desenvolvimento de economia circular, deslocamento populacional e conflitos sociais.
+C	 Necessidade de requalificação profissional, perda de territórios e desequilíbrio ambiental.
+D	 Valorização do conhecimento científico, aumento da resiliência ambiental e ausência de participação social.
+Área livre
+*R180120252*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   2
+R18012025 - 18_Administracao.indb   2
+09/10/2025   10:16:06
+09/10/2025   10:16:06
+3
+FORMAÇÃO GERAL
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   2 R18012025 - 18_Administracao.indb   2 09/10/2025   10:16:06 09/10/2025   10:16:06 3 FORMAÇÃO GERAL ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+36 | 2025_administracao_PV_1.pdf | página 4 | questão 4
+TEXTO 1
+O cinema é um espetáculo e, salvo exceções, o filme não é concebido para ser um documento histórico.
+É feito em primeiro lugar para ser vendido, e não para ser conservado em um museu, ainda menos
+em arquivos. Isto, contudo, não o impede de deter funções sociais diferenciadas, exercidas por meio
+da imprensa profissional, da crítica e do discurso analítico recente. Nesses termos, a instituição
+cinematográfica produziu grandes categorias de classificação reformuladas pela televisão: jornais televisivos
+para informar, documentários para educar, ficção para distrair.
+Os filmes de ficção são ainda mais suspeitos, uma vez que têm uma função de divertimento, ainda que
+não raro um divertimento sério, quando se trata de colocar grandes problemas humanos e culturais, como
+puderam também fazer o teatro e o romance. Esses, com efeito, impõem questões contemporâneas,
+ou mesmo tentam testemunhar diretamente, principalmente nos períodos de crise, para informar e
+registrar uma memória visual e sonora dos eventos. Em certos casos específicos, pode-se mesmo solicitar
+ao cinema assumir um papel social ou político.
+LAGNY, M. O Cinema como Fonte de História. In: Cinematógrafo: um olhar sobre a História.
+ Salvador: EDUFBA, 2009 (adaptado).
+TEXTO 2
+Ainda Estou Aqui levou o prêmio de Melhor Filme Internacional no Oscar 2025. Essa foi a primeira vez que
+o Brasil trouxe o troféu para casa. Baseado no livro de Marcelo Rubens Paiva, o filme trata da morte do
+pai do autor, durante o período da ditadura militar no Brasil, a partir do ponto de vista de sua mãe, Eunice
+Paiva. O político e engenheiro foi tirado de casa em 1971 por agentes do regime e nunca mais retornou.
+Até hoje, as circunstâncias da morte não foram totalmente esclarecidas e ninguém foi punido pelo crime.
+Milhões de pessoas assistiram ao longa-metragem nos cinemas. Em todo o mundo, a produção arrecadou
+mais de US$ 27,4 milhões.
+Disponível em: https://brasildefato.com.br. Acesso em: 20 maio 2025 (adaptado).
+Considerando o Texto 1, que aborda a arte e sua função social, e o Texto 2, que trata da repercussão
+internacional do filme Ainda Estou Aqui, assinale a opção correta.
+A	 A obra cinematográfica mencionada é sobretudo um documento histórico, na medida em que retrata
+o período da ditadura militar e faz um registro detalhado do desaparecimento do pai de Marcelo
+Rubens Paiva.
+B	 O cinema, assim como o teatro e o romance, constrói e produz sentidos, podendo criar significados
+variados, quanto a resgates históricos e representação social, mesmo em obras de entretenimento,
+como o filme mencionado.
+C	 A função do cinema é entreter e divertir, sendo natural a omissão das temáticas históricas, políticas e
+sociais das narrativas de filmes de ficção, como no filme em questão, produzido a partir da visão de um
+familiar do personagem retratado.
+D	 O longa-metragem em questão é emblemático, pois foi a primeira produção brasileira a ganhar o Oscar
+de melhor filme internacional, sendo a obra do cinema nacional mais vista e com a maior arrecadação
+de bilheteria já registrada no País.
+*R180120254*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   4
+R18012025 - 18_Administracao.indb   4
+09/10/2025   10:16:06
+09/10/2025   10:16:06
+5
+FORMAÇÃO GERAL
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   4 R18012025 - 18_Administracao.indb   4 09/10/2025   10:16:06 09/10/2025   10:16:06 5 FORMAÇÃO GERAL ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+37 | 2025_administracao_PV_1.pdf | página 6 | questão 7
+O número crescente de negociações exitosas para a repatriação de bens culturais no mundo mostra que se
+trata de uma ideia propícia ao nosso tempo, afirmou o diplomata Marco Antônio Nakata, diretor do Instituto
+Guimarães Rosa, órgão do Ministério das Relações Exteriores voltado para a diplomacia cultural. As negociações
+de restituição se dão de maneiras variadas e nem sempre partem dos governos; por vezes, comunidades locais
+pedem a restituição de objetos sagrados ou, no caso de fósseis, a comunidade científica nacional se mobiliza.
+Há, ainda, casos de museus e universidades que, por iniciativa própria, fazem a devolução.
+Disponível em: https://g1.globo.com/ciencia/noticia/2023/07/23/. Acesso em: 17 jul. 2025 (adaptado).
+Considerando o texto apresentado, que faz referência a um movimento mundial que defende a
+reterritorialização de objetos históricos, culturais e paleontológicos retirados dos seus países de origem
+durante a colonização ou ilegalmente comercializados nas últimas décadas, assinale a opção que apresenta
+um caso de reterritorialização ocorrido nos últimos anos.
+A	 Exposição temporária de máscaras africanas que compõem o acervo do Museu de Cais de Branly, na França.
+B	 Retorno ao Brasil do Manto Tupinambá, que ficou exposto por mais de 300 anos no Museu Nacional
+da Dinamarca.
+C	 Aquisição, por colecionadores particulares, de artefatos maias que foram negociados em leilão
+internacional nos Estados Unidos.
+D	Digitalização de cerâmicas pelo Museu de Etnologia em Lisboa, que possui a maior coleção de
+peças indígenas brasileiras da Europa.
+*R180120256*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   6
+R18012025 - 18_Administracao.indb   6
+09/10/2025   10:16:07
+09/10/2025   10:16:07
+7
+FORMAÇÃO GERAL
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   6 R18012025 - 18_Administracao.indb   6 09/10/2025   10:16:07 09/10/2025   10:16:07 7 FORMAÇÃO GERAL ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+38 | 2025_administracao_PV_1.pdf | página 9 | questão 10
+A diáspora científica é composta por pesquisadores com mestrado, doutorado ou pós-doutorado que
+deixam o país e não retornam. Uma pesquisa financiada pela Fundação de Amparo à Pesquisa do Estado
+de São Paulo (Fapesp) analisou a diáspora científica brasileira a partir de uma amostra de 1 200 pessoas
+em vários países. Ao todo, 67% disseram estar no exterior trabalhando, 31% estavam estudando e 2%
+não estavam nem estudando, nem trabalhando. Apenas 12% estavam desempregados quando saíram
+do Brasil. Entre aqueles que querem retornar ao país, muitos não o fazem por falta de oportunidade.
+A ideia de repatriação é relevante para aqueles que querem retornar, mas ela não é compreendida como
+uma opção única para todos os casos. A migração não é considerada uma perda permanente para o País
+se o membro da diáspora continuar contribuindo para a realização de pesquisas nacionais. Podem ser
+estabelecidas estratégias de engajamento com os membros da diáspora, que vão além de seu retorno
+físico ao país de origem.
+Disponível em: https://theconversation.com/. Acesso em: 2 jun. 2025 (adaptado).
+Considerando o texto, assinale a opção que apresenta uma estratégia adequada para motivar
+pesquisadores que migraram do Brasil para o exterior a continuarem colaborando para o desenvolvimento
+da ciência, da inovação e da tecnologia do país.
+A	 Implementar um sistema de mentoria por meio do qual os membros da diáspora preparem estudantes
+brasileiros para trabalharem em instituições de pesquisa no exterior.
+B	 Promover iniciativas de reconexão dos membros da diáspora com as atividades científicas no Brasil,
+com vistas ao seu retorno ao País ou à sua cooperação com instituições de pesquisa nacionais.
+C	 Criar um programa governamental que busque reduzir o desemprego de profissionais com mestrado,
+doutorado ou pós-doutorado no Brasil, principal causa da migração dessas pessoas para outros países.
+D	 Desestimular o deslocamento de novos pesquisadores por meio de leis que incentivem a permanência
+em seu local de formação, de modo a contribuir para o desenvolvimento científico e tecnológico nacional.
+Área livre
+*R180120259*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE
+2
+0
+2
+5
+E
+N
+A
+D
+E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   9
+R18012025 - 18_Administracao.indb   9
+09/10/2025   10:16:07
+09/10/2025   10:16:07
+FORMAÇÃO GERAL
+10
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N', 'A)', 'D) E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   9 R18012025 - 18_Administracao.indb   9 09/10/2025   10:16:07 09/10/2025   10:16:07 FORMAÇÃO GERAL 10 ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+39 | 2025_administracao_PV_1.pdf | página 11 | questão 13
+A implantação do teletrabalho no Tribunal de Justiça de Pernambuco (TJPE) representa um marco significativo
+na modernização das atividades judiciais e administrativas, alinhando-se às demandas contemporâneas de
+eficiência, flexibilidade e sustentabilidade ambiental. Essa modalidade de trabalho trouxe oportunidades
+relevantes, como a redução de custos operacionais, a descentralização das atividades e o aprimoramento
+da qualidade de vida dos servidores. Além disso, impulsionou a transformação digital da instituição,
+fortalecendo o uso de ferramentas tecnológicas e promovendo maior celeridade processual.
+MACHADO, M.; SANTOS, M. Teletrabalho: desafios, oportunidades e impactos na dinâmica do trabalho contemporâneo.
+Revista Ibero-Americana de Humanidades, Ciências e Educação, São Paulo, v. 11, n. 1, jan. 2025 (adaptado).
+Considerando as informações do texto, assinale a opção que apresenta uma estratégia que viabilizaria a
+consolidação do teletrabalho como prática eficiente e sustentável na administração pública.
+A	 Investir continuamente em infraestrutura tecnológica, capacitação dos servidores e suporte técnico,
+bem como fortalecer as políticas de gestão de pessoas.
+B	 Permitir que os servidores estabeleçam a própria rotina de trabalho, definindo unilateralmente suas
+metas, seus prazos e os melhores canais de comunicação.
+C	 Realizar reuniões virtuais diárias com toda a equipe, logo após o fim do expediente, com vistas ao
+acompanhamento e ao monitoramento das atividades realizadas no dia.
+D	 Reforçar os mecanismos de controle do ponto eletrônico com o objetivo de mensurar a efetividade e
+a produtividade do servidor, além do seu engajamento com as políticas da instituição.
+*R1801202511*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE
+2
+0
+2
+5
+E
+N
+A
+D
+E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   11
+R18012025 - 18_Administracao.indb   11
+09/10/2025   10:16:07
+09/10/2025   10:16:07
+FORMAÇÃO GERAL
+12
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N', 'A)', 'D) E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   11 R18012025 - 18_Administracao.indb   11 09/10/2025   10:16:07 09/10/2025   10:16:07 FORMAÇÃO GERAL 12 ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+40 | 2025_administracao_PV_1.pdf | página 16 | questão 16
+Com a pandemia de Covid-19, trabalhadores passaram a repensar seus estilos de vida, invertendo o
+fluxo migratório e deslocando-se de grandes cidades para localidades menores, mesmo com redução de
+salário. Os profissionais da área de tecnologia agora decidem onde querem trabalhar. Para essas pessoas,
+São Paulo não é mais uma opção. Um dos destinos é o parque tecnológico localizado em Recife. O período
+trouxe uma mudança sobre o que os funcionários esperam do trabalho. “As pessoas viram que é possível
+fazer as coisas de uma maneira diferente e unir a flexibilidade que o setor da tecnologia oferece com a
+qualidade de vida”, afirma uma especialista da área. Antes, uma profissional de tecnologia entrevistada
+trabalhava no modelo presencial. Com a mudança de cidade, veio também uma alteração no formato,
+que atualmente é 100% remoto. Em Recife, as empresas notaram que precisavam de um esforço especial
+para reter os talentos da própria região e atrair outros profissionais de localidades mais distantes. Isso
+proporciona uma experiência aos funcionários e os estimula a não migrarem para empresas de outras
+regiões do Brasil e do exterior.
+Disponível em: https://www.terra.com.br/noticias/educacao/carreira/. Acesso em: 12 set. 2025 (adaptado).
+Considerando o tema da reportagem apresentada, assinale a opção que indica os dois subsistemas de
+recursos humanos citados no modelo de negócio descrito no texto.
+A	 Desenvolvimento e monitoramento de recursos humanos.
+B	 Recrutamento e manutenção de recursos humanos.
+C	 Capacitação e orientação de recursos humanos.
+D	 Gestão e avaliação de recursos humanos.
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+41 | 2025_administracao_PV_1.pdf | página 18 | questão 19
+Em uma empresa de médio porte cuja atividade econômica principal é a fabricação metalomecânica,
+identificou-se a consolidação dos princípios de governança da agenda ESG (Environment, Social,
+Governance) como uma das prioridades para seu crescimento e expansão. Para uma organização ser de fato
+considerada ESG, ela precisa basear suas práticas nos três pilares – o ambiental, o social e o de governança.
+Entretanto, o debate a respeito desse conceito tem focado muito mais os aspectos ambientais e sociais,
+do que a importância da governança – o G da sigla.
+Disponível em: https://www.crasp.gov.br/crasp/site/noticias/governanca-e-o-pilar-mais-complexo-do-esg.
+ Acesso em: 20 maio 2025 (adaptado).
+A partir das informações apresentadas no texto, assinale a opção que indica uma ação relacionada às
+diretrizes de governança.
+A	 Gestão de resíduos utilizados no processo produtivo da empresa, com o emprego de tecnologias inovadoras
+para transformar resíduos em energia.
+B	 Averiguação das necessidades da comunidade local onde a empresa está localizada e implementação
+de ações de parcerias com seus stakeholders.
+C	 Implantação de conjunto de procedimentos com o objetivo de manter a empresa conforme as regras
+vigentes, sejam elas internas ou externas, visando fomentar uma cultura ética.
+D	 Sensibilização e treinamento de todos os colaboradores da organização, com o objetivo de promover o
+conhecimento de políticas de compliance, a ética corporativa e a adoção de mecanismos de transparência.
+Área livre
+*R1801202518*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   18
+R18012025 - 18_Administracao.indb   18
+09/10/2025   10:16:08
+09/10/2025   10:16:08
+19
+ADMINISTRAÇÃO
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   18 R18012025 - 18_Administracao.indb   18 09/10/2025   10:16:08 09/10/2025   10:16:08 19 ADMINISTRAÇÃO ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+42 | 2025_administracao_PV_1.pdf | página 21 | questão 22
+Estar alinhado a uma política de compliance significa estar em conformidade com as leis, com os padrões
+éticos e com os regulamentos internos e externos. Sua função é minimizar os riscos e guiar as empresas
+para que seu comportamento seja adequado. O compliance é um sistema de controle interno que permite
+esclarecer e proporcionar maior segurança àqueles que utilizam a contabilidade e suas demonstrações
+financeiras para análise econômico-financeira. O compliance poderá estar presente desde os primeiros
+passos de uma empresa, seguindo os normativos e as regulamentações e buscando a prevenção
+de riscos, seja no setor financeiro, seja no ambiental, seja no sistemático de dados, entre outros setores e
+departamentos que possam gerar algum dano para a sociedade ou para a própria empresa. O compliance
+ambiental objetiva a prevenção dos possíveis riscos ambientais que as empresas possam ter em função
+de sua atividade, buscando um planejamento estratégico para mitigar esses riscos.
+ZANELLA, J. V.; SANTANA, V. C. P. Gerenciamento sustentável nas empresas perante o compliance ambiental.
+ Revista Academia de Direito, v. 5, p. 590-605, 2023 (adaptado).
+Uma corporação empresarial que atua há 40 anos no mercado brasileiro de cervejas decidiu investir em um
+projeto sustentável de envase em determinado município brasileiro. Essa empresa, que é criteriosa em suas
+práticas ambientais e tem reputação consolidada perante a sociedade, possui o objetivo de reforçar seu
+sistema de compliance.
+À luz da perspectiva abordada no texto, é correto afirmar que a empresa referida, para alcançar seu
+objetivo, deve
+A	 ampliar mecanismos para redução de riscos, especialmente ambientais, reforçando os procedimentos
+éticos e transparentes e buscando promover o desenvolvimento local por meio da geração de emprego
+e de renda.
+B	 empreender um conjunto de procedimentos externos, procurando reforçar o controle do
+comportamento organizacional e minimizar os riscos de eventuais danos ambientais provocados pela
+produção industrial de cervejas.
+C	 desenvolver um manual de conformidade em relação às suas regras comerciais e às suas
+práticas internas, a fim de constituir, perante a sociedade, uma imagem de empresa capaz de suprir as
+lacunas contempladas no Pacto Global 2030.
+D	 conduzir medidas de combate ao atual desequilíbrio entre as práticas comerciais e os procedimentos
+internos e externos, os quais visam garantir que a empresa, ao promover o compliance, exteriorize seu
+papel de organização sustentável diante da sociedade.
+Área livre
+*R1801202521*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE
+2
+0
+2
+5
+E
+N
+A
+D
+E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   21
+R18012025 - 18_Administracao.indb   21
+09/10/2025   10:16:08
+09/10/2025   10:16:08
+ADMINISTRAÇÃO
+22
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N', 'A)', 'D) E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   21 R18012025 - 18_Administracao.indb   21 09/10/2025   10:16:08 09/10/2025   10:16:08 ADMINISTRAÇÃO 22 ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+43 | 2025_administracao_PV_1.pdf | página 23 | questão 24
+Uma empresa especializada em serviços de limpeza tem recebido, nos últimos meses, reclamações recorrentes
+de seus clientes sobre a inconsistência na qualidade do serviço, o atraso nas visitas agendadas e a baixa
+autonomia de seus trabalhadores em campo para resolver imprevistos. A fim de lidar com esse problema,
+os diretores da empresa decidiram utilizar uma metodologia centrada no usuário e adotar as seguintes etapas
+do Design Thinking para encontrar soluções inovadoras: (1) empatia; (2) definição do problema; (3) ideação;
+(4) prototipagem; (5) teste. Em uma das etapas, foi elaborado o seguinte desafio: “Como podemos melhorar
+a experiência do cliente garantindo qualidade consistente nos serviços e, ao mesmo tempo, aumentar
+a autonomia e a satisfação dos funcionários em campo?”. Em outra etapa, foi desenvolvido um mínimo
+produto viável (MVP) que consistia em um aplicativo com três funções principais: checklist digital; botão de
+emergência para suporte; e área para feedback do cliente.
+Nessa situação, as etapas do Design Thinking adequadas para a elaboração do referido desafio e para o
+desenvolvimento do MVP são, respectivamente, as etapas de
+A	 ideação e teste.
+B	 ideação e prototipagem.
+C	 definição do problema e teste.
+D	 definição do problema e prototipagem.
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+44 | 2025_administracao_PV_1.pdf | página 25 | questão 27
+Uma empresa do setor de sustentabilidade ambiental deu início a uma reestruturação organizacional como
+parte da implementação de seu novo planejamento estratégico para os próximos cinco anos. Esse plano tem
+como pilares: o fortalecimento da cultura organizacional baseada em valores como colaboração, inovação e
+responsabilidade socioambiental; a valorização dos talentos internos; e a otimização do uso de recursos
+humanos de forma integrada entre os departamentos. Durante a revisão da estrutura de cargos e do plano de
+carreira, o setor de recursos humanos identificou que alguns departamentos estavam superdimensionados,
+enquanto algumas áreas estratégicas enfrentavam escassez de profissionais qualificados. Além disso,
+foi constatado que certos cargos apresentavam desalinhamento com os valores da organização, o que
+prejudicava o clima organizacional e a cooperação entre equipes.
+Considerando os princípios da gestão estratégica e da gestão de pessoas, bem como a necessidade de alinhar
+cargos e carreiras à cultura organizacional para promover um ambiente colaborativo, assinale a opção que
+apresenta a ação adequada a ser adotada pelo setor de recursos humanos nessa situação.
+A	 Estabelecer metas de desempenho para os setores superdimensionados, justificando sua manutenção
+e estimulando a produtividade interna.
+B	 Realocar trabalhadores com base na afinidade interpessoal entre equipes e gestores, priorizando a
+harmonia do ambiente de trabalho a curto prazo.
+C	 Rever a estrutura de cargos e carreiras com base nas competências organizacionais, realizando realocação
+de funcionários e incentivando o desenvolvimento profissional.
+D	 Incentivar a contratação externa para as áreas com déficit de pessoal, buscando acelerar o cumprimento
+do planejamento estratégico, ainda que sem revisão imediata dos cargos existentes.
+Área livre
+*R1801202525*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE
+2
+0
+2
+5
+E
+N
+A
+D
+E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   25
+R18012025 - 18_Administracao.indb   25
+09/10/2025   10:16:08
+09/10/2025   10:16:08
+ADMINISTRAÇÃO
+26
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N', 'A)', 'D) E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   25 R18012025 - 18_Administracao.indb   25 09/10/2025   10:16:08 09/10/2025   10:16:08 ADMINISTRAÇÃO 26 ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20 2 5', 'E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+45 | 2025_administracao_PV_1.pdf | página 28 | questão 30
+O mercado de trabalho tem passado por constantes transformações e, com o avanço da Inteligência
+Artificial (IA), os impactos se tornam cada vez mais evidentes. Desde 2018, estudos já indicavam o
+crescimento de diferentes setores da economia sob a influência da IA, com a otimização de processos,
+aumento de produtividade e diminuição de tarefas repetitivas. Um estudo de 2023, da McKinsey,
+identificou que 79% das empresas já tiveram contato com IA, e 22% usam-na regularmente. De acordo
+com o relatório Future of Jobs, de 2023, do World Economic Forum, 74,9% das organizações pretendem
+implementar IA até o final de 2027, entre os mais diversos setores, como os de manufatura, transporte,
+serviços financeiros, saúde, recursos humanos, comércio e varejo. Criam-se, assim, novas funções que
+demandam competências inéditas, promovendo-se a ascensão de cargos híbridos, como operadores de
+sistemas autônomos e especialista em interação homem-máquina.
+PAES, J. IA no Mercado de Trabalho: impactos e tendências para o futuro próximo. Gupy Blog, [s.d.].
+Disponível em: https://www.gupy.io/blog/ia-mercado-trabalho. Acesso em: 20 jun. 2025 (adaptado).
+Em relação à força de trabalho, para atender às novas demandas de modernização das organizações,
+é necessário ter em vista que
+A	 as habilidades comportamentais e relacionais devem adequar-se de modo a favorecer a aquisição de
+conhecimentos técnicos aplicados.
+B	 as tarefas repetitivas e padronizadas serão substituídas pela aplicação da IA, o que acarretará em
+menor produtividade dos trabalhadores.
+C	 os cargos não afetados pela IA devem ser priorizados pelos trabalhadores, para que sua empregabilidade
+seja mantida e a necessidade de novas qualificações seja minimizada.
+D	 a capacidade de adaptação e de aprendizado contínuo deve ser mobilizada, de modo que o valor
+seja agregado ao trabalho por meio de competências intelectuais e relacionais.
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+46 | 2025_administracao_PV_1.pdf | página 30 | questão 33
+Uma empresa fabricante de bicicletas lançou recentemente uma linha de bicicletas elétricas voltada ao público
+urbano e jovem, com foco em sustentabilidade e mobilidade alternativa. No entanto, notou que as vendas
+não se mantiveram após o pico inicial de lançamento. Para solucionar esse problema, a equipe de marketing
+deve indicar uma estratégia ligada à garantia e à manutenção do produto, considerando as características
+de heterogeneidade, inseparabilidade, intangibilidade e perecibilidade.
+Considerando essa situação, assinale a opção que apresenta a estratégia correta para ampliar as vendas,
+com base na lógica de serviços.
+A	 Enfatizar a melhoria da qualidade do produto, o que evitaria a necessidade de realização de manutenção
+da bicicleta durante os primeiros 18 meses de operação do serviço.
+B	 Publicar, em redes sociais, tutoriais que ensinem o público-alvo da empresa a realizar a manutenção
+de suas próprias bicicletas elétricas, o que promoveria a redução de custos.
+C	 Incorporar ao produto um serviço de manutenção gratuita da bicicleta durante os primeiros 18 meses,
+a ser realizado em rede autorizada escolhida pelo cliente, mantendo-se o padrão de qualidade da fábrica.
+D	 Oferecer vouchers de manutenção do produto, permitindo que o cliente escolha a oficina na qual deseja levar
+sua bicicleta, o que é benéfico devido à variabilidade de entrega de serviços dos diferentes fornecedores.
+ALTERNATIVAS ESTRUTURADAS: []
+======================================================================
+
+47 | 2025_administracao_PV_1.pdf | página 32 | questão 36
+Enfrentar os desafios econômicos, sociais e ambientais emergentes exige novas ideias, abordagens
+inovadoras e maiores níveis de cooperação multilateral. A inovação e a digitalização desempenham um
+papel cada vez mais importante em praticamente todos os setores e na vida cotidiana dos cidadãos.
+Assim, os formuladores de políticas estão colocando o imperativo da inovação no centro de suas
+agendas políticas, considerando os quatro tipos: (i) inovação de produto; (ii) inovação de processo;
+(iii) inovação organizacional; e (iv) inovação de marketing.
+OECD/Eurostat. Oslo Manual 2018: Guidelines for Collecting, Reporting and Using Data on Innovation.
+ 4. ed. The Measurement of Scientific, Technological and Innovation Activities.
+Paris/Eurostat, Luxembourg: OECD Publishing, 2018 (adaptado).
+Determinada empresa fornecedora de softwares de apoio à decisão gerencial para corretoras de imóveis
+e imobiliárias implementou recentemente, em razão da elevada competição no setor de tecnologia,
+um método de produção significativamente melhorado, representado pelo uso de novas técnicas e de
+equipamentos de última geração. Essa mudança proporcionou mais rapidez na entrega dos produtos aos
+clientes e na prestação diferenciada de suporte tecnológico, o que levou ao aumento da receita da empresa
+em curto prazo diante da evolução no fluxo operacional.
+Em relação aos tipos de inovação apresentados no texto, é correto afirmar que a inovação implementada
+pela empresa de softwares corresponde ao conceito de
+A	 inovação organizacional.
+B	 inovação de marketing.
+C	 inovação de processo.
+D	 inovação de produto.
+Área livre
+*R1801202532*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   32
+R18012025 - 18_Administracao.indb   32
+09/10/2025   10:16:09
+09/10/2025   10:16:09
+33
+ADMINISTRAÇÃO
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   32 R18012025 - 18_Administracao.indb   32 09/10/2025   10:16:09 09/10/2025   10:16:09 33 ADMINISTRAÇÃO ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+48 | 2025_administracao_PV_1.pdf | página 34 | questão 39
+A cadeia de suprimentos do arroz em uma cidade é composta por fabricante, distribuidor e varejista.
+A tabela a seguir apresenta o histórico de 2 meses das transações dessa cadeia de suprimentos, de modo
+que as siglas EI e EF significam, respectivamente, estoque inicial e estoque final.
+Mês
+Fabricante
+Distribuidor
+Varejista
+Demanda
+Jan.
+Produção
+EI: 100
+Compra
+EI: 100
+Compra
+EI: 100
+100
+100
+EF: 100
+100
+EF: 100
+100
+EF: 100
+Fev.
+Produção
+EI: 100
+Compra
+EI: 100
+Compra
+EI: 100
+110
+180
+EF: 140
+140
+EF: 120
+120
+EF: 110
+A tabela mostra a situação inicial em janeiro, em que a demanda do consumidor era de 100 e toda a cadeia
+a montante atendeu a essa demanda, como mostram os valores comprados pelo varejista e pelo distribuidor
+e a produção do fabricante. Em fevereiro, a demanda do consumidor aumentou para 110. Como o varejista
+possuía somente 100 em estoque, ele fez um pedido de compra de 120, pois planejava deixar 110 em
+estoque e atender aos 10 que faltavam para suprir completamente à demanda. O distribuidor, por sua vez,
+fez um pedido de compra de 140, pois precisava atender aos 20 que faltavam e deixar 120 em estoque.
+Por fim, o fabricante decidiu produzir 180, pois precisava suprir os 40 que faltavam e manter 140 unidades
+em estoque. Observa-se, assim, que um aumento de 10 na demanda do consumidor gerou um efeito em
+toda a cadeia, o que dobrou a quantidade disponível planejada a cada elo.
+Nessa situação, para reduzir o efeito chicote, os membros dessa cadeia de suprimentos devem
+A	 utilizar ferramentas de comunicação integrada de forma que cada membro da cadeia de suprimentos
+conheça a demanda do consumidor.
+B	 atender à variação da demanda com terceirização e contratação de mão de obra extra, repassando o
+valor do custo para o consumidor final.
+C	 aumentar a capacidade de produção e distribuição, a fim de conseguir atender às variações da
+demanda com agilidade e menor custo possível.
+D	 romper a negociação entre os elos da cadeia, visto que uma pequena alteração na demanda gerou
+grande impacto no planejamento de produção do fabricante.
+Área livre
+*R1801202534*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE20
+2
+5
+E
+N
+ADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   34
+R18012025 - 18_Administracao.indb   34
+09/10/2025   10:16:09
+09/10/2025   10:16:09
+35
+ADMINISTRAÇÃO
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N ADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   34 R18012025 - 18_Administracao.indb   34 09/10/2025   10:16:09 09/10/2025   10:16:09 35 ADMINISTRAÇÃO ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+49 | 2025_administracao_PV_1.pdf | página 37 | questão 42
+O segmento de produção de energia fotovoltaica tem passado por mudanças provocadas pelo aumento
+da taxa de energia solar, conhecido como taxação do sol, que se iniciou com uma alíquota de 15% no
+ano de 2023 e chegará a 100% em 2029. Ainda que a taxação não incida sobre o consumo próprio de
+uma usina, ela é cobrada sobre o excedente de produção disponibilizado na rede de distribuição, como forma
+de custear as distribuidoras e limitar a quantidade de energia que transita pela rede, evitando panes
+no sistema. Diante disso, empresas que tenham a intenção de baratear seus custos de energia por meio
+da implantação de uma microusina de geração de energia fotovoltaica devem estar atentas ao aumento
+do custo de colocação do excesso produzido nas redes de distribuição.
+Como forma de avaliar o risco envolvido nesse contexto, determinado analista objetiva utilizar um modelo
+de avaliação de investimento que contemple o valor do projeto e os benefícios futuros correspondentes,
+bem como algumas medidas mitigadoras do risco, como a aquisição de baterias para armazenamento
+da energia excedente, ocasionada pela mudança gradativa da tabela da taxação do sol provocada pela
+regulamentação setorial.
+Nessa situação, o objetivo do analista será atendido caso ele adote um modelo de avaliação que inclua
+A	 o prazo de retorno do investimento (payback) e o aumento do custo de produção (limitado ao excesso
+disponibilizado na rede de distribuição), desde que considere também o indicador de rentabilidade do
+investimento, que deve ser superior à taxação do sol de 15%.
+B	 a taxa interna de retorno, o indicador de rentabilidade do investimento e o prazo de retorno do
+investimento (payback), aplicados em cenários distintos (com ou sem aquisição de baterias), além de
+considerar a escala de aumento da taxação do sol, iniciada em 15%.
+C	 a taxa interna de retorno e o prazo de retorno do investimento (payback), considerando o efeito da
+aquisição de baterias na estocagem da energia excedente, desde que preveja a ocorrência de cenários
+de descontos progressivos da taxação do sol, inferiores a 15%, e realize a análise de sensibilidade de
+tais cenários.
+D	 o aumento do custo total de produção da energia gerada para próprio consumo e seu excedente,
+sendo este custo inteiramente proporcionado pela taxação do sol, além de considerar os índices de
+rentabilidade do investimento, a taxa interna de retorno e o prazo de retorno do investimento (payback),
+igual ou superior a 15%.
+*R1801202537*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE
+2
+0
+2
+5
+E
+N
+A
+D
+E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   37
+R18012025 - 18_Administracao.indb   37
+09/10/2025   10:16:09
+09/10/2025   10:16:09
+ADMINISTRAÇÃO
+38
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+ALTERNATIVAS ESTRUTURADAS: ['E) N', 'A)', 'D) E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   37 R18012025 - 18_Administracao.indb   37 09/10/2025   10:16:09 09/10/2025   10:16:09 ADMINISTRAÇÃO 38 ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025']
+======================================================================
+
+50 | 2025_administracao_PV_1.pdf | página 39 | questão 45
+O objetivo fundamental da avaliação de desempenho é melhorar a qualidade das decisões tomadas.
+As técnicas de avaliação de desempenho procuram fornecer aos trabalhadores informações sobre sua
+própria atuação para que possam aperfeiçoá-la. As informações sobre desempenho podem servir para
+quatro propósitos gerais: (i) apresentar informações sobre pontos fortes e fracos; (ii) diferenciar os
+indivíduos, objetivando recompensas; (iii) avaliar o sistema de recursos humanos da organização; e (iv)
+gerar um arquivo documental para apoiar determinadas ações, como desligamentos. Para distribuição das
+recompensas, a medida mais valiosa deveria ser os resultados alcançados. Para decidir quais trabalhadores
+devem passar por treinamentos ou desenvolvimento de suas carreiras, devem-se usar as características
+individuais como critério, como o grau de conhecimento.
+MILKOVICH, G. T.; BOUDREAU, J. W. Administração de Recursos Humanos. São Paulo: Atlas, 2006 (adaptado).
+Uma empresa de turismo utiliza uma escala tipo Likert para avaliar o desempenho dos seus quatro
+funcionários, considerando os seguintes critérios, ponderados por seus respectivos pesos:
+•	conhecimento do trabalho (peso 5): compreensão clara dos fatos ou fatores pertinentes à atividade;
+•	qualidades pessoais (peso 3): personalidade, apresentação pessoal, sociabilidade, liderança, integridade;
+•	cooperação (peso 2): habilidade e boa vontade de trabalhar com colegas, chefes e subordinados.
+A escala possui 5 pontos, que correspondem às seguintes características: (5) excelente; (4) bom;
+(3) satisfatório; (2) razoável; e (1) insatisfatório. Na avaliação do último ano, as notas atribuídas pela
+gerência de recursos humanos aos funcionários, para cada critério, foram as seguintes:
+Funcionários
+Tempo de casa
+(em anos)
+NOTAS ATRIBUÍDAS PELA GERÊNCIA DE RH
+Conhecimento do
+trabalho (peso 5)
+Qualidades
+pessoais (peso 3)
+Cooperação
+(peso 2)
+W
+2
+3
+4
+5
+X
+3
+4
+4
+4
+Y
+5
+4
+5
+3
+Z
+3
+5
+5
+2
+Diante da drástica redução de fluxo na compra de passagens e de hospedagens no último semestre, a
+empresa decidiu desligar um desses funcionários, o que deverá ser feito com base na avaliação de seu
+desempenho, conforme o quadro apresentado.
+Considerando-se o exposto no texto e a situação hipotética apresentada, o funcionário que deve ser
+desligado é o
+A	 W, porque seu desempenho é considerado apenas satisfatório quanto ao conhecimento do trabalho,
+quesito mais relevante para a estratégia do negócio.
+B	 X, porque seu desempenho não foi considerado excelente em nenhum dos critérios, o que significa
+que o colaborador não se destaca nesses três quesitos.
+C	 Y, porque seu desempenho quanto ao conhecimento do trabalho foi considerado somente bom,
+mas deveria ser excelente, tendo em vista seu tempo de casa.
+D	 Z, porque, apesar de seu desempenho ter sido excelente em dois critérios, recebeu a pior avaliação
+quanto ao quesito cooperação, fator essencial em atividades do ramo.
+*R1801202539*
+ENADE2025ENADE2025ENADE2025ENADE2025ENADE
+2
+0
+2
+5
+E
+N
+A
+D
+E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025
+R18012025 - 18_Administracao.indb   39
+R18012025 - 18_Administracao.indb   39
+09/10/2025   10:16:09
+09/10/2025   10:16:09
+AVALIAÇÃO GLOBAL DA PROVA
+ALTERNATIVAS ESTRUTURADAS: ['E) N', 'A)', 'D) E2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025EMADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025ENADE2025 R18012025 - 18_Administracao.indb   39 R18012025 - 18_Administracao.indb   39 09/10/2025   10:16:09 09/10/2025   10:16:09 AVALIAÇÃO GLOBAL DA PROVA']
+======================================================================

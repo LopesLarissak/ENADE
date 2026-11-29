@@ -1,0 +1,13 @@
+﻿etapa;particao;offset_atual;offset_intermediario;lag
+antes;0;63;150;87
+antes;1;64;141;77
+antes;2;81;165;84
+depois;0;66;150;84
+depois;1;64;141;77
+depois;2;81;165;84
+intermediario;0;150;150;0
+intermediario;1;68;141;73
+intermediario;2;81;165;84
+final;0;150;150;0
+final;1;141;141;0
+final;2;165;165;0
