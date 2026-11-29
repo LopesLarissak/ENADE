@@ -1,0 +1,95 @@
+name: Reprodutibilidade e segurança Git
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  git-security:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - name: Verificar arquivos locais e modelo de ambiente
+        run: bash scripts/verify_git_security.sh
+      - name: Procurar segredos no histórico Git
+        uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_COMMENTS: "false"
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: "false"
+          GITLEAKS_ENABLE_SUMMARY: "false"
+  clean-compose:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Criar .env efêmero com segredos aleatórios
+        run: |
+          cp .env.example .env
+          python3 - <<'PY'
+          from pathlib import Path
+          import secrets
+
+          values = {
+              "API_SECRET": secrets.token_hex(32),
+              "REDIS_PASSWORD": secrets.token_hex(32),
+              "LDAP_PASSWORD": secrets.token_hex(32),
+              "KRB5_KDC_MASTER_PASSWORD": secrets.token_hex(32),
+          }
+          values["REDIS_URL"] = f"redis://:{values['REDIS_PASSWORD']}@redis:6379/0"
+          path = Path(".env")
+          lines = path.read_text().splitlines()
+          found = set()
+          for index, line in enumerate(lines):
+              key = line.split("=", 1)[0] if "=" in line else ""
+              if key in values:
+                  lines[index] = f"{key}={values[key]}"
+                  found.add(key)
+          if found != values.keys():
+              raise SystemExit(".env.example sem todas as variáveis de teste")
+          path.write_text("\n".join(lines) + "\n")
+          PY
+      - name: Validar configuração Compose
+        run: docker compose config --quiet
+      - name: Subir a stack de um checkout limpo
+        run: docker compose up -d --build --wait --wait-timeout 900
+      - name: Confirmar saúde da API
+        run: |
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://localhost:8000/health >/dev/null; then
+              echo "API saudável após docker compose up."
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "API não ficou saudável dentro do prazo." >&2
+          exit 1
+      - name: Diagnosticar falha do Compose sem expor segredos
+        if: failure()
+        run: |
+          docker compose ps -a
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          import subprocess
+
+          sensitive = {"API_SECRET", "REDIS_PASSWORD", "LDAP_PASSWORD", "KRB5_KDC_MASTER_PASSWORD", "REDIS_URL"}
+          values = []
+          for line in Path(".env").read_text().splitlines():
+              key, sep, value = line.partition("=")
+              if sep and key in sensitive and value:
+                  values.append(value)
+          result = subprocess.run(["docker", "compose", "logs", "--no-color", "--tail=120", "openldap"], capture_output=True, text=True, check=False)
+          output = result.stdout + "\n" + result.stderr
+          for value in sorted(values, key=len, reverse=True):
+              output = output.replace(value, "[REDACTED]")
+          output = re.sub(r"(?i)((?:\w*password|\w*secret|\w*token)\s*[:=]\s*)\S+", r"\1[REDACTED]", output)
+          print(output[-12000:])
+          PY
+      - name: Encerrar serviços e remover volumes temporários
+        if: always()
+        run: docker compose down -v --remove-orphans

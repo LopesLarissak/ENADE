@@ -21,6 +21,7 @@ def main():
         "EVAL_TEACHER_PASSWORD": secrets.token_hex(20),
         "ELASTIC_PASSWORD": secrets.token_hex(24),
     }
+    values["REDIS_URL"] = f"redis://:{values['REDIS_PASSWORD']}@redis:6379/0"
     ldif = (root / "infra/ldap/01-base.ldif").read_text()
     replacements = iter([values["EVAL_STUDENT_PASSWORD"], values["EVAL_TEACHER_PASSWORD"]])
     ldif = re.sub(r"(?m)^userPassword:.*$", lambda _: "userPassword: " + next(replacements), ldif)
