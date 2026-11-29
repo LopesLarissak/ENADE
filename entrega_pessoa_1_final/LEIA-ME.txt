@@ -1,0 +1,1 @@
+Entrega consolidada da pessoa 1. O Word e PDF contêm as seções 2 a 4 para integração ao artigo da equipe. CSV revisado preservado sem alterar marcações manuais. lag_final.txt é a captura textual intermediária original; lag_final_confirmado.txt transcreve a captura final. Vazão medida apenas na extração/publicação, não ponta a ponta. Não há auditoria integral da DLQ ou dos IDs.

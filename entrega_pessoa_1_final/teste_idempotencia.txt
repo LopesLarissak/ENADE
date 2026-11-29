@@ -1,0 +1,1 @@
+Reprocessamento dos três PDFs: 152 registros publicados novamente. Contagem antes e após o consumo completo: 152 documentos. Lag final zero. Não houve aumento da contagem, resultado compatível com idempotência por ID determinístico. Não foi realizada comparação integral dos IDs antes e depois. Evidência: prints/03_lag_zero.png e publicacao.txt.

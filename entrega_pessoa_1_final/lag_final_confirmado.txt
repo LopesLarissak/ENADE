@@ -1,0 +1,6 @@
+Transcrição da captura prints/03_lag_zero.png, 29/11/2026, 15:19. Grupo enade-elastic-indexer-v1, tópico enade.questions.
+Partição | offset atual | offset final | lag
+0 | 150 | 150 | 0
+1 | 141 | 141 | 0
+2 | 165 | 165 | 0
+Elasticsearch: count=152; shards total=1, successful=1, failed=0.
